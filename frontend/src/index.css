@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary:     #faf9f6;
+  --bg-secondary:   #f2f0ea;
+  --bg-card:        #ffffff;
+  --border:         rgba(90,75,55,0.12);
+  --border-strong:  rgba(90,75,55,0.22);
+  --text-primary:   #1a1510;
+  --text-secondary: #6b5e4e;
+  --text-muted:     #a0917f;
+  --gold:           #c9942a;
+  --teal:           #0d9488;
+  --radius-md:      8px;
+  --radius-lg:      16px;
+  --shadow-card:    0 1px 3px rgba(0,0,0,0.06);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.mesh-bg {
+  background-color: var(--bg-primary);
+  background-image:
+    radial-gradient(ellipse 80% 60% at 10% 0%,   rgba(212,160,40,0.07) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 80% at 90% 100%,  rgba(13,148,136,0.06) 0%, transparent 60%);
+}
+
+.card {
+  background:    var(--bg-card);
+  border:        1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow:    var(--shadow-card);
+}
+
+.skeleton {
+  background:      linear-gradient(90deg, var(--bg-secondary) 25%, var(--border) 50%, var(--bg-secondary) 75%);
+  background-size: 200% 100%;
+  animation:       shimmer 1.6s infinite;
+  border-radius:   4px;
+}
+
+@keyframes shimmer {
+  0%   { background-position:  200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.ai-answer p          { margin-bottom: 0.75rem; font-size: 13.5px; line-height: 1.75; color: var(--text-secondary); }
+.ai-answer p:last-child { margin-bottom: 0; }
+.ai-answer strong     { color: var(--text-primary); font-weight: 500; }
+.citation             { font-size: 11px; color: var(--gold); font-family: monospace; }
+
+input, textarea, select { font-family: 'DM Sans', sans-serif; font-size: 13px; }
+
+::-webkit-scrollbar       { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 99px; }
