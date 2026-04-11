@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Graph RAG — Financial Intelligence Engine
 
 Longitudinal & Comparative Intelligence Engine using:
@@ -181,3 +182,7 @@ graph_rag/
 (:Metric)-[:NEXT_PERIOD]->(:Metric)    ← temporal chain
 (:Metric)-[:SOURCED_FROM]->(:Chunk)
 ```
+=======
+# Fin_Manifesto
+AI-powered financial intelligence suite: multi-document RAG for trend analysis, benchmarking, anomaly detection, PDF extraction, ESG mapping, and automated dashboards.
+>>>>>>> f253666ee24b1d49faddfe49cd8210316827514b
