@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "2022",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": null,
+    "operating_income": null,
+    "eps": 6.73,
+    "total_assets": null,
+    "total_liabilities": 110574,
+    "total_equity": null,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": null,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "An investment in the Company's common stock or debt securities involves risks and uncertainties. The Company seeks to identify, manage and mitigate risks to our business, but uncertainties and risks are difficult to predict and many are outside of the Company's control and cannot therefore be eliminated. In addition to the other information in this report and the Company's other filings with the SEC, investors should consider carefully the factors set forth below. Investors should be aware that it is not possible to predict or identify all such factors and that the following is not meant to be a complete discussion of all potential risks or uncertainties. If known or unknown risks or uncertainties materialize, the Company's business, results of operations or financial condition could be adversely affected, potentially in a material way.",
+      "## Risks Related to Our Business, Industry and Operations",
+      "## The Company's businesses operate in highly competitive product markets and competitive pressures could adversely affect the Company's earnings.",
+      "The Company faces substantial competition in all three operating segments and in all geographic markets. The Company's businesses compete with companies of all sizes on the basis of cost-effectiveness, technological innovations, intellectual property rights, product performance, real or perceived product advantages, pricing and availability and rate of reimbursement. The Company also competes with other market participants in securing rights to acquisitions, collaborations and licensing agreements with third parties. Competition for rights to product candidates and technologies may result in significant investment and acquisition costs and onerous agreement terms for the Company. Competitors' development of more effective or less costly products, and/or their ability to secure patent and other intellectual property rights and successfully market products ahead of the Company, could negatively impact sales of the Company's existing products as well as its ability to bring new products to market despite significant prior investment in the related product development.",
+      "For the Company's Pharmaceutical businesses, loss of patent exclusivity for a product often is followed by a substantial reduction in sales as competitors gain regulatory approval for generic and other competing products and enter the market. Similar competition can be triggered by the loss of exclusivity for a biological product. For the Company's MedTech businesses, technological innovation, product quality, reputation and customer service are especially important to competitiveness. Development by other companies of new or improved products, processes and technologies could threaten to make the Company's products or technologies less desirable, less economical or obsolete. The Company's Consumer Health businesses face intense competition from other branded products and retailers' private-label brands. If the Company fails to sufficiently differentiate and market its brand name consumer products, this could adversely affect revenues and profitability of those products.",
+      "## Interruptions and delays in manufacturing operations could adversely affect the Company's business, sales and reputation.",
+      "The Company's manufacture of products requires the timely delivery of sufficient amounts of complex, high-quality components and materials. The Company's subsidiaries operate 89 manufacturing facilities as well as sourcing from thousands of suppliers around the world. The Company has in the past, and may in the future, face unanticipated interruptions and delays in manufacturing through its internal or external supply chain. Manufacturing disruptions can occur for many reasons including regulatory action, production quality deviations or safety issues, labor disputes, labor shortages, sitespecific incidents (such as fires), natural disasters such as hurricanes and other severe weather events, raw material shortages, political unrest, terrorist attacks and epidemics or pandemics. Such delays and difficulties in manufacturing can result in product shortages, declines in sales and reputational impact as well as significant remediation and related costs associated with addressing the shortage.",
+      "## The Company relies on third parties to manufacture certain of our products. Any failure by or loss of a third-party manufacturer could result in delays and increased costs, which may adversely affect our business.",
+      "The Company relies on third parties to manufacture certain of our products. We depend on these third-party manufacturers to allocate to us a portion of their manufacturing capacity sufficient to meet our needs, to produce products of acceptable quality and at acceptable manufacturing yields and to deliver those products to us on a timely basis and at acceptable prices. However, we cannot guarantee that these third-party manufacturers will be able to meet our near-term or long-term manufacturing requirements, which could result in lost sales and have an adverse effect on our business.",
+      "Other risks associated with our reliance on third parties to manufacture these products include reliance on the third party for regulatory compliance and quality assurance, misappropriation of the Company's intellectual property, limited ability to manage our inventory, possible breach of the manufacturing agreement by the third party and the possible termination or nonrenewal of the manufacturing agreement by the third party at a time that is costly or inconvenient for us. Moreover, if any of our third-party manufacturers suffers any damage to facilities, loses benefits under material agreements, experiences power outages, encounters financial difficulties, is unable to secure necessary raw materials from its suppliers or suffers any other reduction in efficiency, the Company may experience significant business disruption. In the event of any such disruption, the"
+    ]
+  },
+  "esg": {
+    "employee_count": 152700
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "8 negative vs 5 positive keywords."
+  }
+}

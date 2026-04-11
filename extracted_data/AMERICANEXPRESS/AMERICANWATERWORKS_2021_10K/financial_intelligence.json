@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "2021",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": 6,
+    "operating_income": 1196,
+    "eps": null,
+    "total_assets": 88,
+    "total_liabilities": 27,
+    "total_equity": null,
+    "total_debt": null,
+    "cash_and_equivalents": 116,
+    "operating_cash_flow": 1441,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "We operate in a market and regulatory environment that involves significant  risks, many of which are beyond our control. In addition to the other information  included or incorporated  by reference in this Annual Report on Form 10-K, the following material factors should be considered in evaluating our business and future prospects. Any of the following risks, either alone or taken together, could materially and adversely affect our business, financial position, results of operations, cash flows and liquidity.",
+      "## Risks Related to Our Industry and Business Operations",
+      "## Our Regulated Businesses are subject to extensive regulation by state PUCs and other regulatory agencies, which significantly affects our business, financial condition, results of operations and cash flows. Our Regulated Businesses also may be subject to fines, penalties and other sanctions for an inability to meet these regulatory requirements.",
+      "Our Regulated Businesses provide water and wastewater services to our customers through subsidiaries that are subject to regulation by state PUCs. This regulation affects the rates we charge our customers and has a significant  impact  on  our  business  and  operations.  Generally,  the  state  PUCs  authorize  us  to  charge  rates  that  they  determine  are  sufficient  to  recover  our  prudently  incurred operating expenses, including, but not limited to, operating and maintenance costs, depreciation, financing costs and taxes, and provide us with the opportunity to earn an appropriate rate of return on invested capital.",
+      "Our ability to successfully implement our business plan and strategy depends on the rates authorized by the various state PUCs. We periodically file rate increase applications with state PUCs. The ensuing administrative process may be lengthy and costly. Our rate increase requests may or may not be approved, or may be partially approved, and any approval may not occur in a timely manner. Moreover, a PUC may not approve a rate request to an extent that is sufficient to:",
+      "- cover our expenses, including purchased water and costs of chemicals, fuel and other commodities used in our operations;",
+      "- enable us to recover our investment; and",
+      "- provide us with an opportunity to earn an appropriate rate of return on our investment.",
+      "Approval by the PUCs is also required in connection with other aspects of our Regulated Businesses, which are required to have numerous permits, approvals and certificates from the PUCs that regulate their businesses and authorize acquisitions, dispositions, debt and/or equity financing, and, in certain cases, affiliated transactions. Some state PUCs are empowered to impose financial penalties, fines and other sanctions for non-compliance with applicable rules and regulations. Although we believe that each utility subsidiary has obtained or sought renewal of the material permits, approvals and certificates necessary for its existing operations, we are unable to predict the impact that future regulatory activities may have on our business.",
+      "PUCs and other governmental authorities have taken, and may continue to take, emergency or other actions in light of the on-going COVID-19 pandemic that may impact us, including prohibiting the termination of service for non-payment and extending or delaying procedural schedules in our regulatory proceedings. We are unable to predict the range of impacts that the ongoing COVID-19 pandemic and other related events may have on our ability to obtain these approvals as needed or requested by our Regulated Businesses in the ordinary course or at all, or the nature or impacts of any further emergency or other action that may be taken by the PUCs or other governmental authorities."
+    ]
+  },
+  "esg": {
+    "employee_count": 6400
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "8 negative vs 7 positive keywords."
+  }
+}

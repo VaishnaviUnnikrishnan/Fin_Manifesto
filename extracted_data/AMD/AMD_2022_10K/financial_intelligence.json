@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "2022",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": 1320,
+    "operating_income": 1264,
+    "eps": null,
+    "total_assets": 633,
+    "total_liabilities": 76,
+    "total_equity": 54750,
+    "total_debt": null,
+    "cash_and_equivalents": 2300,
+    "operating_cash_flow": 3565,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "The risks and uncertainties described below are not the only ones we face. If any of the following risks actually occurs, our business, financial condition or results of operations could be materially adversely affected. In addition, you should consider the interrelationship and compounding effects of two or more risks occurring simultaneously.",
+      "The following is a summary of the principal risks that could adversely affect our business, operations and financial results.",
+      "- Intel Corporation's dominance of the microprocessor market and its aggressive business practices may limit our ability to compete effectively on a level playing field.",
+      "- Global economic and market uncertainty may adversely impact our business and operating results.",
+      "- The semiconductor industry is highly cyclical and has experienced severe downturns that have materially adversely affected, and may continue to materially adversely affect, our business in the future.",
+      "- The demand for our products depends in part on the market conditions in the industries into which they are sold. Fluctuations  in  demand  for  our products or a market decline in any of these industries could have a material adverse effect on our results of operations.",
+      "- The loss of a significant customer may have a material adverse effect on us.",
+      "- The ongoing novel coronavirus (COVID-19) pandemic could materially adversely affect our business, financial condition and results of operations.",
+      "- The markets in which our products are sold are highly competitive.",
+      "- Our operating results are subject to quarterly and seasonal sales patterns."
+    ]
+  },
+  "esg": {
+    "employee_count": 25000
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "8 negative vs 6 positive keywords."
+  }
+}

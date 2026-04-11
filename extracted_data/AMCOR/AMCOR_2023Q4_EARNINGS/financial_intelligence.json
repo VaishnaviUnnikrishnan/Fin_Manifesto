@@ -1,0 +1,29 @@
+{
+  "company": "",
+  "year": "",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": 14544,
+    "net_income": 1224,
+    "operating_income": 252,
+    "eps": null,
+    "total_assets": 17426,
+    "total_liabilities": null,
+    "total_equity": null,
+    "total_debt": null,
+    "cash_and_equivalents": 775,
+    "operating_cash_flow": 1526,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": []
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "7 negative vs 3 positive keywords."
+  }
+}

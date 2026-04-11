@@ -1,0 +1,29 @@
+{
+  "company": "",
+  "year": "2016",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": null,
+    "operating_income": 17936,
+    "eps": 1.0,
+    "total_assets": 1999,
+    "total_liabilities": null,
+    "total_equity": null,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": 22110,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": []
+  },
+  "esg": {
+    "employee_count": 16000
+  },
+  "management_tone": {
+    "sentiment": "neutral",
+    "justification": "Balanced or inconclusive tone."
+  }
+}

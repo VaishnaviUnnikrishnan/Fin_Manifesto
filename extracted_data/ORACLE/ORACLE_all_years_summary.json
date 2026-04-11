@@ -1,0 +1,42 @@
+{
+  "2005": {
+    "company": "",
+    "year": "2005",
+    "report_type": "10-K",
+    "currency": "USD",
+    "financials": {
+      "revenue": null,
+      "net_income": 202,
+      "operating_income": null,
+      "eps": null,
+      "total_assets": null,
+      "total_liabilities": null,
+      "total_equity": null,
+      "total_debt": null,
+      "cash_and_equivalents": null,
+      "operating_cash_flow": null,
+      "free_cash_flow": null
+    },
+    "risks": {
+      "main_risks": [
+        "included elsewhere in this Annual Report.",
+        "We  operate  globally  and  are  subject  to  numerous  U.S.  federal,  state  and  foreign  laws  and  regulaons  covering  a  wide  variety  of  subject  maers.  For informaon about governmental regulaons applicable to our business, refer to Item 1A Risk Factors included elsewhere in this Annual Report.",
+        "Our Annual Reports on Form 10-K, Quarterly Reports on Form 10-Q, Current Reports on Form 8-K and amendments to those reports filed pursuant to Secons 13(a)  and  15(d)  of  the  Exchange  Act  are  available,  free  of  charge,  on  the  SEC  website  at  www.sec.gov  and  our  Investor  Relaons  website  at www.oracle.com/investor as soon as reasonably praccable aer we electronically file such materials with, or furnish them to, the SEC. We use our Investor Relaons website as a means of disclosing material non-public informaon. Accordingly, investors should monitor our Investor Relaons website, in addion to following  our  press  releases,  SEC  filings  and  public  conference  calls  and  webcasts.  In  addion,  informaon  regarding  our  environmental  policy  and  global sustainability  iniaves  and  soluons are also available  on  our  website  at  www.oracle.com/corporate/cizenship.  The  informaon posted on or accessible through our website is not incorporated into this Annual Report. The references to our websites are intended to be inacve textual references only.",
+        "| Name                | Office(s)                                                       |",
+        "|---------------------|-----------------------------------------------------------------|",
+        "| Lawrence J. Ellison | Chairman of the Board of Directors and Chief Technology Officer |",
+        "| Safra A. Catz       | Chief Execuve Officer and Director                              |",
+        "| Jeffrey O. Henley   | Vice Chairman of the Board of Directors                         |",
+        "| Edward Screven      | Execuve Vice President, Chief Corporate Architect               |",
+        "| Stuart Levey        | Execuve Vice President, Chief Legal Officer                     |"
+      ]
+    },
+    "esg": {
+      "employee_count": null
+    },
+    "management_tone": {
+      "sentiment": "negative",
+      "justification": "8 negative vs 6 positive keywords."
+    }
+  }
+}

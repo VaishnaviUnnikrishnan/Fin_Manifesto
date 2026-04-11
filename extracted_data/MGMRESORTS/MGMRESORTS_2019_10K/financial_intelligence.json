@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "1995",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": 12286257,
+    "net_income": 2,
+    "operating_income": 3940215,
+    "eps": 1.0,
+    "total_assets": null,
+    "total_liabilities": 20463301,
+    "total_equity": 12662919,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": 1810401,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "You should be aware that the occurrence of any of the events described in this section and elsewhere in this report or in any other of our filings with the SEC could have a material adverse effect on our business, financial position, results of operations and cash flows. In evaluating us, you should consider carefully, among other things, the risks described below.",
+      "## Risks Relating to Our Substantial Indebtedness",
+      "Our substantial indebtedness and significant financial commitments, including the fixed component of our rent payments, and our debt guarantees could adversely affect our operations and financial results and impact our ability  to  satisfy  our  obligations . As of December 31, 2019, we had approximately  $11.3  billion  of  principal  amount  of  indebtedness  outstanding  on  a  consolidated  basis.  The  Operating  Partnership  and  MGM  China,  our consolidated subsidiaries, had $4.4 billion and $2.2 billion, respectively, of indebtedness outstanding. Any increase in the interest rates applicable to our existing or future borrowings would increase the cost of our indebtedness and reduce the cash flow available to fund our other liquidity needs. We do not guarantee MGM China's or the Operating Partnership's obligations under their respective debt agreements and, to the extent MGM China or the Operating Partnership were to cease to produce cash flow sufficient to service their indebtedness, our ability to make additional investments into such entities is limited by the covenants in our existing senior credit facility.",
+      "In addition, our substantial indebtedness and significant financial commitments could have important negative consequences on us, including:",
+      "- increasing our exposure to general adverse economic and industry conditions;",
+      "- limiting our flexibility to plan for, or react to, changes in our business and industry;",
+      "- limiting our ability to borrow additional funds for working capital requirements, capital expenditures, debt service requirements, execution of our business strategy (including returning value to our shareholders) or other general operating requirements;",
+      "- making it more difficult for us to make payments on our indebtedness; or",
+      "- placing us at a competitive disadvantage compared to less-leveraged competitors.",
+      "Moreover, our businesses are  capital  intensive.  For  our  owned,  leased  and  managed  resorts  to  remain  attractive  and  competitive,  we  must  periodically  invest  significant  capital  to  keep  the  properties  well-maintained, modernized and refurbished. Moreover, our leases with MGP, the Bellagio BREIT Venture, and the MGP BREIT Venture have fixed rental payments (with annual escalators) and also require us to apply a percentage of net revenues generated at the leased properties to capital expenditures at those properties. Such investments require an ongoing supply of cash and, to the extent that we cannot fund expenditures from cash generated by operations, funds must be borrowed or otherwise obtained. Similarly, development projects, including any potential future development of an integrated resort in Japan, and acquisitions could require significant capital commitments, the incurrence of additional debt, guarantees of third-party debt or the incurrence of contingent liabilities, any or all of which could have an adverse effect on our business, financial condition and results of operations."
+    ]
+  },
+  "esg": {
+    "employee_count": 11000
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "8 negative vs 6 positive keywords."
+  }
+}

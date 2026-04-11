@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "2004",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": null,
+    "operating_income": 1450,
+    "eps": null,
+    "total_assets": null,
+    "total_liabilities": null,
+    "total_equity": 5000,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": null,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "Described below are certain risks that we believe apply to our business and the industry in which we operate. You should carefully consider each of the following risk factors in conjunction with other information provided in this Annual Report on Form 10-K and in our other public disclosures. The risks described below highlight potential events, trends or other circumstances that could adversely affect our business, financial condition, results of operations, cash flows, liquidity or access to sources of financing, and consequently, the market value of our common stock and debt instruments. These risks could cause our future results to differ materially from historical results and from guidance we may provide regarding our expectations of future financial performance. The risks described below are not an exhaustive list of all the risks we face. There may be others that we have not identified or that we have deemed to be immaterial. All forward-looking statements made by us or on our behalf are qualified by the risks described below.",
+      "## We face strong competition from traditional store-based retailers, multi-channel retailers, internet-based businesses, our vendors and other forms of retail commerce, which directly affects our sales and margins.",
+      "The retail business is highly competitive. Price is of primary importance to customers and price transparency and comparability continues to increase, particularly as a result of digital technology. The ability of consumers to compare prices on a real-time basis puts additional pressure on us to maintain competitive prices to attract customers. We compete with many other local, regional, national and international retailers, as well as certain of our vendors who offer their products directly to consumers. Some of our competitors have greater market presence and financial resources than we do. The retail industry continues to experience a trend toward an increase in sales initiated online and using mobile applications, and some online-only businesses are not required to collect and remit sales taxes in all U.S. states, which can negatively impact the ability of multi-channel retailers to be price competitive. Online and multi-channel retailers are also increasing their focus on delivery services, with customers increasingly seeking faster, guaranteed delivery times and low-price or free shipping. Our ability to be competitive on delivery times and delivery cost depends on many factors, and our failure to successfully manage these factors and offer competitive delivery options could negatively impact the demand for our products. In addition, because our business strategy is based on offering superior levels of customer service utilizing a multi-channel platform, our cost structure is higher than some of our competitors. Changes in the levels of these various competitive factors may have a significant impact on consumer demand for our products and services and the margins we can generate from them.",
+      "## Failure to anticipate and respond to changing consumer preferences in a timely manner could result in a decline in our sales.",
+      "Our success depends on our vendors' and our ability  to successfully introduce new products, services and technologies to consumers, including, among other factors, the frequency of product and service innovations, how accurately we predict consumer preferences, the level of consumer demand, the availability of merchandise, the related impact on the demand for existing products and the competitive environment. Consumers continue to have a wide variety of choices in terms of how and where they purchase the products and services we sell. Failure to accurately predict and adapt to constantly changing technology and consumer preferences, spending patterns and other lifestyle decisions, could have a material adverse effect on our revenues and results of operations.",
+      "## Macroeconomic pressures in the U.S. and key international markets could adversely affect consumer spending and our financial results.",
+      "Some of our products and services are viewed by some consumers to be discretionary items rather than necessities. As a result, our results of operations are sensitive to changes in macroeconomic conditions that impact consumer spending. Consumer confidence, employment levels, oil prices, interest rates, tax rates, availability of consumer financing, housing market conditions, and costs for items such as fuel and food, can adversely affect consumers' demand for the products  and services that we offer. Our future results could be significantly adversely impacted by these factors.",
+      "## If we fail to attract, develop and retain qualified employees, including employees in key positions, our business and operating results may be harmed.",
+      "Our performance is highly dependent on attracting and retaining qualified employees, including our senior management team and other key employees. Our strategy of offering high quality services and assistance for our customers requires a highly trained and engaged workforce. The turnover rate in the retail industry is relatively high, and there is an ongoing need to recruit and train new employees. Factors that affect our ability to maintain sufficient numbers of qualified employees include employee morale, our reputation, unemployment rates, competition from other employers and our ability to offer appropriate compensation packages. Our inability to recruit a sufficient number of qualified individuals or failure to retain key employees in the future may impair our efficiency and effectiveness and our ability to pursue growth opportunities. In addition, a significant amount of turnover of senior management employees with specific knowledge relating to us, our operations and our industry may negatively impact our operations.",
+      "## Consumer demand for the products and services we sell could decline if we fail to maintain positive brand perception and recognition."
+    ]
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "neutral",
+    "justification": "Balanced or inconclusive tone."
+  }
+}

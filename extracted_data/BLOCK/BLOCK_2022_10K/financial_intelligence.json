@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "2021",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": 12,
+    "net_income": null,
+    "operating_income": null,
+    "eps": null,
+    "total_assets": null,
+    "total_liabilities": 14112985,
+    "total_equity": 17251355,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": 175903,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "Investing in our securities involves a high degree of risk. You should carefully consider the risks and uncertainties described below, together with all of the other  information  in  this Annual  Report  on  Form  10-K,  including  the  section  titled Management's Discussion and Analysis of  Financial  Condition  and  Results  of Operation s and our consolidated financial statements and related notes, before making any investment decision with respect to our securities. The risks and uncertainties described below may not be the only ones we face. If any of the risks actually occur, our business could be materially and adversely affected. In that event, the market price of our Class A common stock could decline, and you could lose part or all of your investment.",
+      "Our business operations are subject to numerous risks and uncertainties, including those outside of our control, that could cause our actual results to be harmed, including risks regarding the following:",
+      "Risks related to our business and our industry:",
+      "- our ability to retain existing sellers and customers, attract new sellers and customers, and increase sales to both new and existing sellers and customers;",
+      "- our investments in our business and ability to maintain profitability;",
+      "- our ability to maintain, protect, and enhance our brands;",
+      "- our efforts to expand our product portfolio and market reach;",
+      "- our ability to develop products and services to address the rapidly evolving market for payments and financial services;",
+      "- competition in our markets and industry;",
+      "- risks related to disruptions in the cryptocurrency market;"
+    ]
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "8 negative vs 6 positive keywords."
+  }
+}

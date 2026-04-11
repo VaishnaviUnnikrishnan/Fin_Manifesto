@@ -1,0 +1,102 @@
+{
+  "1995": {
+    "company": "",
+    "year": "1995",
+    "report_type": "10-K",
+    "currency": "USD",
+    "financials": {
+      "revenue": null,
+      "net_income": null,
+      "operating_income": null,
+      "eps": null,
+      "total_assets": 8135,
+      "total_liabilities": 4892,
+      "total_equity": null,
+      "total_debt": null,
+      "cash_and_equivalents": null,
+      "operating_cash_flow": 666,
+      "free_cash_flow": null
+    },
+    "risks": {
+      "main_risks": [
+        "## Risks Related to Our Business and Industry",
+        "## Our inability to implement our long-range strategic plan may adversely affect our future results.",
+        "Our  ability  to  successfully  implement  and  execute  our  long-range  strategic  plan  is  dependent  on  many  factors.  Our strategies  may  require  significant  capital  investment  and  management  attention.  Additionally,  any  new  initiative  is subject  to  certain  risks  including  customer  acceptance  of  our  products  and  renovated  store  designs,  competition, product differentiation, the ability to attract and retain qualified personnel, and our ability to successfully integrate our acquisitions and implement technological initiatives. If we cannot successfully execute our strategic growth initiatives or if the long-range plan does not adequately address the challenges or opportunities we face, our financial condition and results of operations may be adversely affected. Additionally, failure to meet shareholder expectations, particularly with respect to sales, supplier diversification, cost-cutting programs, operating margins, and earnings per share, would likely result in volatility in the market value of our stock.",
+        "## The retail athletic footwear and apparel business is highly competitive.",
+        "Our athletic footwear and apparel operations compete primarily with athletic footwear specialty stores, sporting goods stores, department stores, traditional shoe stores, mass merchandisers, and online retailers, as well as our merchandise vendor suppliers direct-to-customers channels. Although we sell an increasing proportion of our merchandise online, a significantly faster shift in customer buying patterns to purchasing athletic footwear, athletic apparel, and sporting goods online could have a material adverse effect on our business results. In addition, all of our significant suppliers operate retail stores and distribute products directly through the internet and others may follow. Should this continue to occur or accelerate, and if our customers decide to purchase directly from our suppliers, it could have a material adverse effect on our business, financial condition, and results of operations.",
+        "The principal competitive factors in our markets are selection of merchandise, customer experience, reputation, store location,  advertising,  and  price.  We  cannot  assure  that  we  will  continue  to  be  able  to  compete  successfully  against existing or future competitors. Our expansion into markets served by our competitors, and entry of new competitors or expansion  of  existing  competitors  into  our  markets,  could  have  a  material  adverse  effect  on  our  business,  financial condition, and results of operations.",
+        "## A change in the relationship with any of our key suppliers or the unavailability of key products at competitive prices could affect our financial health.",
+        "Our business is dependent to a significant degree upon our ability to obtain premium product and the ability to purchase brand-name  merchandise  at  competitive  prices  from  a  limited  number  of  suppliers.  In  addition,  we  have  negotiated volume discounts, cooperative advertising, and markdown allowances with our suppliers, as well as the ability to cancel orders  and  return  excess  or  unneeded  merchandise.  We  cannot  be  certain  that  such  terms  with  our  suppliers  will continue in the future.",
+        "We purchased 87% of our merchandise in  2021  from  our  top  five  suppliers  and  we  expect  to  continue  to  obtain  a significant  percentage  of  our  athletic  product  from  these  suppliers  in  future  periods.  Approximately  68%  of  all merchandise purchased in 2021 was purchased from one supplier - Nike, Inc. ('Nike'). Each of our banners are highly dependent on Nike. Individually, they purchased between 50% and 75% of their merchandise from Nike during the year. Merchandise  that  is  high  profile  and  in  high  demand  is  allocated  by  our  suppliers  based  upon  their  own  criteria. Beginning  with  the  fourth  quarter  of  2022,  we  do  not  expect  any  one  supplier  to  represent  more  than  55%  of merchandise purchases. We cannot be certain that our suppliers will allocate sufficient amounts to us in the future or whether our suppliers will choose to further sell such merchandise through their own direct-to-customers channel.",
+        "Our inability to obtain merchandise in a timely manner from major suppliers as a result of business decisions by our suppliers,  or  any  disruption  in  the  supply  chain,  could  have  a  material  adverse  effect  on  our  business,  financial condition, and results of operations. Because of the high proportion of purchases from Nike, any adverse development in  Nike's  reputation,  financial  condition  or  results  of  operations,  or  the  inability  of  Nike  to  develop  and  manufacture products that appeal to our target customers could also have an adverse effect on our business, financial condition, and results  of  operations.  We  cannot  be  certain  that  we  will  be  able  to  acquire  merchandise  at  competitive  prices  or  on competitive terms in the future. These risks could have a material adverse effect on our business, financial condition, and results of operations."
+      ]
+    },
+    "esg": {
+      "employee_count": null
+    },
+    "management_tone": {
+      "sentiment": "negative",
+      "justification": "8 negative vs 7 positive keywords."
+    }
+  },
+  "2021": {
+    "company": "",
+    "year": "2021",
+    "report_type": "10-K",
+    "currency": "USD",
+    "financials": {
+      "revenue": null,
+      "net_income": 96,
+      "operating_income": null,
+      "eps": null,
+      "total_assets": null,
+      "total_liabilities": 4503,
+      "total_equity": null,
+      "total_debt": null,
+      "cash_and_equivalents": 351,
+      "operating_cash_flow": null,
+      "free_cash_flow": null
+    },
+    "risks": {
+      "main_risks": [
+        "| Item 1A.Risk Factors                                                                  |     31 |"
+      ]
+    },
+    "esg": {
+      "employee_count": null
+    },
+    "management_tone": {
+      "sentiment": "negative",
+      "justification": "7 negative vs 5 positive keywords."
+    }
+  },
+  "FOOTLOCKER_2022_8K_dated-2022-05-20": {
+    "company": "",
+    "year": "",
+    "report_type": "",
+    "currency": "",
+    "financials": {
+      "revenue": null,
+      "net_income": null,
+      "operating_income": null,
+      "eps": null,
+      "total_assets": null,
+      "total_liabilities": null,
+      "total_equity": null,
+      "total_debt": null,
+      "cash_and_equivalents": null,
+      "operating_cash_flow": null,
+      "free_cash_flow": null
+    },
+    "risks": {
+      "main_risks": []
+    },
+    "esg": {
+      "employee_count": null
+    },
+    "management_tone": {
+      "sentiment": "positive",
+      "justification": "2 positive vs 0 negative keywords."
+    }
+  }
+}

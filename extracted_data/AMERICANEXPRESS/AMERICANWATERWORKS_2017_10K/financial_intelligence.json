@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "2017",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": 4,
+    "operating_income": 1244,
+    "eps": null,
+    "total_assets": 50,
+    "total_liabilities": 17,
+    "total_equity": null,
+    "total_debt": null,
+    "cash_and_equivalents": 55,
+    "operating_cash_flow": 1449,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "We operate  in  a  market  and  regulatory  environment  that  involves  significant  risks,  many  of  which  are  beyond  our  control.  In  addition  to  the  other information included or incorporated by reference in this Form 10-K, the following factors should be considered in evaluating our business and future prospects. Any of the following risks, either alone or taken together, could materially and adversely affect our business, financial position, results of operations, cash flows and liquidity.",
+      "## Risks Related to Our Industry and Business Operations",
+      "Our utility  operations are  subject  to  extensive  economic  regulation  by  state  PUCs  and  other  regulatory  agencies,  which  significantly  affects  our  business, financial condition, results of operations and cash flows. Our utility operations also may be subject to fines, penalties and other sanctions for the inability to meet these regulatory requirements.",
+      "Our Regulated Businesses provide water and wastewater services to our customers through subsidiaries that are subject to economic regulation by state PUCs. Economic regulation affects the rates we charge our customers and has a significant impact on our business and results of operations. Generally, the state PUCs authorize us to charge rates that they determine are sufficient to recover our prudently incurred operating expenses, including, but not limited to, operating and maintenance costs, depreciation, financing costs and taxes, and provide us the opportunity to earn an appropriate rate of return on invested capital.",
+      "Our ability to successfully implement our business plan and strategy depends on the rates authorized by the various state PUCs. We periodically file rate increase applications with state PUCs. The ensuing administrative process may be lengthy and costly. Our rate increase requests may or may not be approved, or may be partially approved, and any approval may not occur in a timely manner. Moreover, a PUC may not approve a rate request to an extent that is sufficient to:",
+      "- cover our expenses, including purchased water and costs of chemicals, fuel and other commodities used in our operations;",
+      "- enable us to recover our investment; and",
+      "- provide us with an opportunity to earn an appropriate rate of return on our investment.",
+      "Approval of the PUCs is also required in connection with other aspects of our utilities' operations. Some state PUCs are empowered to impose financial penalties, fines and other sanctions for non-compliance with applicable rules and regulations. Our utilities are also required to have numerous permits, approvals and certificates from the PUCs that regulate their businesses and authorize acquisitions. Although we believe that each utility subsidiary has obtained or sought renewal of the material permits, approvals and certificates necessary for its existing operations, we are unable to predict the impact that future regulatory activities may have on our business.",
+      "In any of these cases, our business, financial condition, results of operations, cash flows and liquidity may be adversely affected. Even if rates are sufficient, we face the risk that we will not achieve the rates of return on our invested capital to the extent permitted by state PUCs. This could occur if certain conditions exist, including but not limited to, if water usage is less than the level anticipated in establishing rates, or if our investments or expenses prove to be higher than the level estimated in establishing rates."
+    ]
+  },
+  "esg": {
+    "employee_count": 180
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "8 negative vs 6 positive keywords."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "1995",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": null,
+    "operating_income": null,
+    "eps": null,
+    "total_assets": 7907,
+    "total_liabilities": 4614,
+    "total_equity": null,
+    "total_debt": null,
+    "cash_and_equivalents": 536,
+    "operating_cash_flow": 173,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "' in this Annual Report for a discussion of certain risks relating to our business and any investment in  our  securities.  Given  these  risks  and  uncertainties,  you  should  not  rely  on  forward-looking statements as predictions of actual results. Any or all of the forward-looking statements contained in this report, or any other public statement made by us, including by our management, may turn out to be incorrect.",
+      "We are including this cautionary note to make applicable, and take advantage of, the safe harbor provisions of the Private Securities Litigation Reform Act of 1995 for forward-looking statements. We expressly disclaim any obligation to  update  or  revise  any  forward-looking  statements,  whether  as  a  result  of  new  information,  future  events,  or otherwise.",
+      "Foot Locker, Inc., incorporated under the laws of the State of New York in 1989. Foot Locker, Inc. and its subsidiaries hereafter  are  referred  to  as  the  'Registrant,'  'Company,'  'we,'  'our,'  or  'us.'  Foot  Locker,  Inc.  has  its  corporate headquarters in New York.",
+      "Foot Locker, Inc. is a leading footwear and apparel retailer that unlocks the 'inner sneakerhead' in all of us.  As of January 28, 2023, we operated 2,714 stores in 29 countries across North America, Europe, Australia, New Zealand, and Asia, and a franchised store presence in the Middle East and Asia. Foot Locker, Inc. has a strong history of sneaker authority  that  sparks  discovery  and  ignites  the  power  of  sneaker  culture  through  its  portfolio  of  brands,  including Foot Locker, Kids Foot Locker, Champs Sports, WSS, and atmos.",
+      "Ensuring that our customers can engage with us in the most convenient manner for them whether in our stores, on our website, or on our mobile application, is a high priority for us. We use our omni-channel capabilities to bridge the digital world and physical stores, including order-in-store, buy online and pickup-in-store, and buy online and ship-from-store, as well as e-commerce. We operate websites and mobile apps aligned with the brand names of our store banners. These sites offer some of the largest online product selections and provide a seamless link between e-commerce and physical stores.",
+      "The service marks, tradenames, and trademarks appearing in this report (except for Nike, Jordan, adidas, and Puma) are owned by Foot Locker, Inc. or its subsidiaries.",
+      "|                      | January 29, 2022   |        |        | January 28, 2023   | Relocations/   | Square Footage (in thousands)   | Square Footage (in thousands)   |",
+      "|----------------------|--------------------|--------|--------|--------------------|----------------|---------------------------------|---------------------------------|",
+      "|                      |                    | Opened | Closed |                    | Remodels       | Selling                         | Gross                           |",
+      "| Foot Locker U.S. (1) | 816                | 31     | 100    | 747                | 37             | 2,362                           | 4,044                           |"
+    ]
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "8 negative vs 7 positive keywords."
+  }
+}

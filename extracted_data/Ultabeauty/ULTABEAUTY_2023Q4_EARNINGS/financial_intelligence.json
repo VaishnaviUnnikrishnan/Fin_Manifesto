@@ -1,0 +1,29 @@
+{
+  "company": "",
+  "year": "",
+  "report_type": "10-Q",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": null,
+    "operating_income": 447618,
+    "eps": null,
+    "total_assets": null,
+    "total_liabilities": 3410600,
+    "total_equity": 1959811,
+    "total_debt": null,
+    "cash_and_equivalents": 306317,
+    "operating_cash_flow": 1481915,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": []
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "neutral",
+    "justification": "Balanced or inconclusive tone."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": null,
+    "operating_income": 5802,
+    "eps": 481.0,
+    "total_assets": null,
+    "total_liabilities": 12444,
+    "total_equity": 14797,
+    "total_debt": null,
+    "cash_and_equivalents": 3844,
+    "operating_cash_flow": 7230,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "As  previously  discussed,  our  actual  results  could  differ  materially  from  our  forward-looking  statements.  Below  we discuss  some  of  the  factors  that  could  cause  these  differences.  These  and  many  other  factors  described  in  this  report  could adversely affect our operations, performance and financial condition.",
+      "## Risks Related to Our Ability to Grow Our Business",
+      "## The effects of the COVID-19 pandemic have materially affected how we and our customers are operating our businesses, and the duration and extent to which this will impact our future results of operations and overall financial performance remains uncertain.",
+      "The COVID-19 pandemic and related public health measures have materially affected how we and our customers are operating our businesses, and have in the past materially affected our operating results; the duration and extent to which this will impact our future results remain uncertain. Due to our subscription-based business model, the effect of the pandemic may not  be  fully  reflected  in  our  results  of  operations  until  future  periods.  If  the  pandemic  has  a  substantial  impact  on  our employees', partners' or customers' businesses and productivity, our results of operations and overall financial performance may be harmed. The global macroeconomic effects of the pandemic may persist for an indefinite period, including in specific regions of the world or sectors of the economy, even after the pandemic has subsided.",
+      "The spread of COVID-19 has caused us to modify our business practices, including implementing prolonged closures and  limited  reopenings  of  certain  Adobe  offices  and  restricting  employee  travel.  Starting  in  June  2021,  we  began  a  phased reopening of all of our U.S. offices and certain of our international offices, and invited employees located near those reopened offices to return to the office on a voluntary basis. The reopening of our U.S. offices has created and may continue to create additional risks and operational challenges and may require us to make additional investments in the design, implementation and enforcement of new workplace health and safety protocols. Even if we follow what we believe to be best practices, our efforts to reopen our offices safely may not be successful and could expose our employees, partners and customers to health risks, and us to associated liability. Furthermore, additional and/or extended governmental restrictions, new regulations or other changing conditions could cause us to temporarily re-close certain offices. We have offered, and plan to continue to offer, a significant percentage of our employees flexibility in the amount of time they work in an office, which may adversely impact the productivity of certain employees and harm our business, including our future operating results. This may also present risks for our real estate portfolio and strategy and may present operational, cybersecurity and workplace culture challenges that may adversely affect our business.",
+      "We have continued to host virtual-only customer experiences, and we may deem it advisable to similarly alter, postpone or cancel entirely additional customer, employee or industry events in the future. Our virtual customer, employee and industry events may not be as successful as in-person events. Moreover, the conditions caused by the pandemic has affected the rate of IT spending and may in the future adversely affect our customers' ability or willingness to purchase our offerings. We have seen and may continue to see these conditions delay prospective customers' purchasing decisions, adversely impact our ability to provide on-site consulting services to our customers, result in extended payment terms, reduce the value or duration of their subscription contracts or affect attrition rates, all of which could adversely affect our future sales, operating results and overall financial  performance.  Global  and  regional  macroeconomic  effects  of  the  COVID-19  pandemic  and  related  impacts  on  our customers' business operations and their demand for our products and services may persist for an indefinite period, even after the COVID-19 pandemic has subsided.",
+      "Our operations have also been negatively affected by a range of external factors related to the pandemic that are not within our control, and COVID-19 cases (including the emergence and spread of more transmissible variants) continue to surge in certain parts of the world, including the United States. Vaccines for COVID-19 continue to be administered in the United States  and  other  countries  around  the  world,  but  the  extent  and  rate  of  vaccine  adoption,  the  long-term  efficacy  of  these vaccines  and  other  factors  remain  uncertain.  Authorities  throughout  the  world  have  implemented  measures  to  contain  or mitigate the spread of the virus, including physical distancing, travel bans and restrictions, closure of non-essential businesses, quarantines, work-from-home directives, mask requirements, shelter-in-place orders and vaccination programs. These measures have caused, and are continuing to cause, business slowdowns or shutdowns in affected areas, both regionally and worldwide, which have impacted our business and results of operations, may delay the provisioning of our offerings, and may impact our employees. As long as the pandemic continues, our employees will continue to be exposed to health risks, and we could be negatively  impacted  in  the  future  if  a  significant  number  of  our  employees,  or  employees  who  perform  critical  functions, become ill, quarantine as a result of exposure to COVID-19 or do not comply with vaccination programs. As we continue to monitor the situation and public health guidance throughout the world, we may adjust our current policies and practices, and existing and new precautionary measures could negatively affect our operations.",
+      "The extent of the impact from the pandemic depends on future developments that cannot be accurately predicted at this time, such as the duration and spread of the pandemic, future waves of COVID-19 infections (including the spread of variants or  mutant  strains)  resulting  in  additional  preventive  measures  to  contain  or  mitigate  the  spread  of  the  virus,  the  extent  and effectiveness of containment actions, the administration, adoption and efficacy of vaccination programs and the impact of these and other factors on our employees, customers, partners and vendors. If we are not able to respond to and manage the impact of such events effectively, our business will be harmed.",
+      "Finally, to the extent that the pandemic harms our business and results of operations, many of the other risks described in this 'Risk Factors' section may be heightened.",
+      "## Our competitive position and results of operations could be harmed if we do not compete effectively."
+    ]
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "8 negative vs 6 positive keywords."
+  }
+}

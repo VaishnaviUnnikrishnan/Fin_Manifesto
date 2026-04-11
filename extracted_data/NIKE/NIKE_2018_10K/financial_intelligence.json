@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "2017",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": null,
+    "operating_income": null,
+    "eps": 64.0,
+    "total_assets": 22536,
+    "total_liabilities": null,
+    "total_equity": 9812,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": null,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "We report our NIKE Brand operations based on our internal geographic organization. Each NIKE Brand geographic segment operates predominantly in one industry: the design, development, marketing and selling of athletic footwear, apparel and equipment. In June 2017, we announced a new company alignment designed to allow NIKE to better serve the consumer personally, at scale. As a result of this organizational realignment, the Company's reportable operating segments for the NIKE Brand are: North America; Europe, Middle East &amp; Africa (EMEA); Greater China; and Asia Pacific &amp; Latin America (APLA), and include results for the NIKE, Jordan and Hurley brands. Sales through our NIKE Direct operations are managed within each geographic operating segment.",
+      "Converse is also a reportable segment and operates in one industry: the design, marketing, licensing and selling of casual sneakers, apparel and accessories. Converse direct to consumer operations, including digital commerce, are reported within the Converse operating segment results.",
+      "For fiscal 2018 , NIKE Brand and Converse sales in the United States accounted for approximately 42% of total revenues, compared to 46% and 47% for fiscal 2017 and fiscal 2016 , respectively. We sell our NIKE Brand, Jordan Brand, Hurley and Converse products to thousands of retail accounts in the United States, including a mix of footwear stores, sporting goods stores, athletic specialty stores, department stores, skate, tennis and golf shops and other retail accounts. In the United States, we utilize NIKE sales offices to solicit such sales. During fiscal 2018 , our three largest customers accounted for approximately 21% of sales in the United States.",
+      "Our NIKE Direct and Converse direct to consumer operations sell NIKE Brand, Jordan Brand, Hurley and Converse products to consumers through various digital platforms. In addition, our NIKE Direct and Converse direct to consumer operations sell through the following number of retail stores in the United States:",
+      "| U.S. Retail Stores                                         |   Number |",
+      "|------------------------------------------------------------|----------|",
+      "| NIKE Brand factory stores                                  |      220 |",
+      "| NIKE Brand in-line stores (including employee-only stores) |       31 |",
+      "| Converse stores (including factory stores)                 |      112 |",
+      "| Hurley stores (including factory and employee stores)      |       29 |"
+    ]
+  },
+  "esg": {
+    "employee_count": 73100
+  },
+  "management_tone": {
+    "sentiment": "neutral",
+    "justification": "Balanced or inconclusive tone."
+  }
+}

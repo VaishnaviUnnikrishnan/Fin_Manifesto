@@ -1,0 +1,29 @@
+{
+  "company": "",
+  "year": "",
+  "report_type": "",
+  "currency": "",
+  "financials": {
+    "revenue": null,
+    "net_income": null,
+    "operating_income": null,
+    "eps": null,
+    "total_assets": null,
+    "total_liabilities": null,
+    "total_equity": null,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": null,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": []
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "positive",
+    "justification": "1 positive vs 0 negative keywords."
+  }
+}

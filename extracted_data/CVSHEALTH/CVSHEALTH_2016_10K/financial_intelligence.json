@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "1997",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": 5319,
+    "operating_income": null,
+    "eps": null,
+    "total_assets": 93657,
+    "total_liabilities": null,
+    "total_equity": null,
+    "total_debt": null,
+    "cash_and_equivalents": 2,
+    "operating_cash_flow": 10069,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "Retail/LTC Competition - The retail drugstore business is highly competitive. We believe that we compete principally on the basis of: (i) store location and convenience, (ii) customer service and satisfaction, (iii) product selection and variety, and (iv) price. In the markets we serve, we compete with other drugstore chains (e.g., Walgreens and Rite Aid), supermarkets, discount retailers (e.g., Wal-Mart), independent pharmacies, restrictive pharmacy networks, membership clubs, Internet companies, and retail health clinics (including urgent care centers), as well as other mail order pharmacies.",
+      "LTC pharmaceutical services are highly regional or local in nature and within a given geographic area of operation, highly competitive. Our largest competitor nationally is PharMerica. We also compete with numerous local and regional institutional pharmacies, pharmacies owned by long-term care facilities and local retail pharmacies. Some states have enacted 'freedom of choice' or 'any willing provider' requirements as part of their state medicaid programs or in separate legislation, which may increase the competition that we face in providing services to long-term care facility residents in these states.",
+      "Our Corporate Segment provides management and administrative services to support the overall operations of the Company. The Corporate Segment consists of certain aspects of our executive management, corporate relations, legal, compliance, human resources, information technology and finance departments.",
+      "In 2014, the Company and Cardinal Health, Inc. ('Cardinal') established Red Oak Sourcing, LLC ('Red Oak'), a generic pharmaceutical sourcing entity in which the Company and Cardinal each own 50%. Under this arrangement, the Company and Cardinal contributed their sourcing and supply chain expertise to Red Oak and agreed to source and negotiate generic pharmaceutical supply contracts for both companies through Red Oak; however, Red Oak does not own or hold inventory on behalf of either company.",
+      "We fund the growth of our business through a combination of cash flow from operations, commercial paper and other short-term borrowings, proceeds from saleleaseback transactions and long-term borrowings. For additional information on our working capital practices, we refer you to the caption 'Management's Discussion and Analysis - Liquidity and Capital Resources' in our Annual Report to Stockholders for the year ended December 31, 2016, which section is incorporated by reference herein. The majority of our non-pharmacy revenues are paid in cash, or with debit or credit cards. Managed care organizations, pharmacy benefit managers, government-funded health care programs, commercial employers and other third party insurance programs, which represent the vast majority of our consolidated pharmacy revenues, typically settle in less than 30 days. With the exception of our Medicare Part D services, the remainder of our consolidated pharmacy revenues are paid in cash, or with debit or credit cards. As a provider of Medicare Part D services, we contract annually with CMS. Utilization of",
+      "services each plan year results in the accumulation of either a receivable from or a payable to CMS. The timing of settlement of the receivable or payable with CMS may take several quarters which impacts our working capital from year to year.",
+      "As of December 31, 2016, we employed approximately 250,000 colleagues, which included approximately 36,000 pharmacists, nurses, nurse practitioners and physician assistants. The total included approximately 92,000 part-time colleagues who work less than 30 hours per week. To deliver the highest levels of service to our customers, we devote considerable time and attention to our people and service standards. We emphasize attracting and training knowledgeable, friendly and helpful associates to work in our organization.",
+      "We have registered and/or applied to register a variety of our trademarks and service marks used throughout our business, as well as domain names, and rely on a combination of copyright, patent, trademark and trade secret laws, in addition to contractual restrictions, to establish and protect our proprietary rights. We regard our intellectual property as having significant value in our Pharmacy Services and Retail/LTC segments. We are not aware of any facts that could materially impact our continuing use of any of our intellectual property.",
+      "Overview - Much of our business is subject to federal and state laws and regulations. In addition, many of our PBM clients and our payors in the Retail/LTC Segment, including insurers, Medicare Part D plans, Managed Medicaid plans and managed care organizations ('MCOs'), are themselves subject to extensive regulations that affect the design and implementation of prescription drug benefit plans that they sponsor. Similarly, our LTC clients, such as skilled nursing facilities, are subject to government regulations, including many of the same government regulations to which we are subject. The application of these complex legal and regulatory requirements to the detailed operation of our business creates areas of uncertainty. Further, there are numerous proposed health care laws and regulations at the federal and state levels, some of which could adversely affect our business if they are enacted. We are unable to predict what federal or state legislation or regulatory initiatives may be enacted in the future relating to our business or the health care industry in general, or what effect any such legislation or regulations might have on our business. Any failure or alleged failure to comply with applicable laws and regulations as summarized below, or any adverse applications of, or changes in, the laws and regulations affecting our business, could have a material adverse effect on our operating results and/or financial condition. See Item 3, 'Legal Proceedings' for further information.",
+      "Although we believe that we are in material compliance with existing laws and regulations applicable to our various business lines, we cannot give any assurances that our business, financial condition and results of operations will not be materially adversely affected, or that we will not be required to materially change our business practices, based on: (i) future enactment of new health care or other laws or regulations; (ii) the interpretation or application of existing laws or regulations, including the laws and regulations described in this Government Regulation section, as they may relate to our business, the pharmacy services, retail pharmacy, long-term care or retail clinic industry or to the health care industry generally; (iii) pending or future federal or state governmental investigations of our business or the pharmacy services, retail pharmacy, long-term care or retail clinic industry or of the health care industry generally; (iv) institution of government enforcement actions against us; (v) adverse developments in any pending qui"
+    ]
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "8 negative vs 7 positive keywords."
+  }
+}

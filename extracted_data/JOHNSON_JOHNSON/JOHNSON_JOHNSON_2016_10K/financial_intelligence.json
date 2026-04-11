@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "2016",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": null,
+    "operating_income": null,
+    "eps": 5.93,
+    "total_assets": 141208,
+    "total_liabilities": 70790,
+    "total_equity": null,
+    "total_debt": null,
+    "cash_and_equivalents": 5240,
+    "operating_cash_flow": null,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "The Company faces a number of uncertainties and risks that are difficult to predict and many of which are outside of the Company's control. In addition to the other information in this report and the Company's other filings with the SEC, investors should consider carefully the factors set forth below. Investors should be aware that it is not possible to predict or identify all such factors and that the following is not meant to be a complete discussion of all potential risks or uncertainties. If known or unknown risks or uncertainties materialize, the Company's business, results of operations or financial condition could be adversely affected, potentially in a material way.",
+      "## One of the Company's key products, REMICADE ®  (infliximab), is experiencing biosimilar competition, which will result in a reduction in U.S. sales of REMICADE ® .",
+      "The Company has experienced significant challenges to patents covering its largest product, REMICADE ®  (infliximab) (accounting for approximately 9.7% of the Company's total revenues for fiscal 2016), and continues to assert certain patents related to the product. In April 2016, the FDA approved for sale in the United States an infliximab biosimilar to be marketed by a subsidiary of Pfizer Inc. In October 2016, the notice of launch period under the U.S. Biologics Price Competition and Innovation Act (the BPCIA) passed and in November 2016 Pfizer began shipment of an infliximab biosimilar to wholesalers in the United States. Sales of an infliximab biosimilar in the U.S. market will result in a reduction in U.S. sales of REMICADE ® .",
+      "## Global sales in the Company's pharmaceutical and medical devices segments may be negatively impacted by healthcare reforms and increasing pricing pressures.",
+      "Sales of the Company's pharmaceutical and medical device products are significantly affected by reimbursements by third-party payers such as government healthcare programs, private insurance plans and managed care organizations. As part of various efforts to contain healthcare costs, these payers are putting downward pressure on prices at which products will be reimbursed. In the United States, increased purchasing power of entities that negotiate on behalf of Medicare, Medicaid, and private sector beneficiaries, in part due to continued consolidation among health care providers, could result in further pricing pressures. Outside the United States, numerous major markets, including the EU and Japan, have pervasive government involvement in funding healthcare and, in that regard, directly or indirectly impose price controls, limit access to, or reimbursement for, the Company's products, or reduce the value of its intellectual property protection.",
+      "## The Company is subject to significant legal proceedings that can result in significant expenses, fines and reputational damage.",
+      "In the ordinary course of business, Johnson &amp; Johnson and its subsidiaries are subject to numerous claims and lawsuits involving various issues such as patent disputes, product liability and claims that their product sales, marketing and pricing practices violate various antitrust, unfair trade practices and/or consumer protection laws. The most significant of these proceedings are described in Note 21, 'Legal Proceedings' under Notes to the Consolidated Financial Statements included in Item 8 of this Report. While the Company believes it has substantial defenses in these matters, it is not feasible to predict the ultimate outcome of litigation. The Company could in the future be required to pay significant amounts as a result of settlements or judgments in these matters, potentially in excess of accruals. The resolution of, or increase in accruals for, one or more of these matters in any reporting period could have a material adverse effect on the Company's results of operations and cash flows for that period. Furthermore, as a result of cost and availability factors, effective November 1, 2005, the Company ceased purchasing third-party product liability insurance.",
+      "## Product reliability, safety and effectiveness concerns can have significant negative impacts on sales and results of operations, lead to litigation and cause reputational damage.",
+      "Concerns about product safety, whether raised internally or by regulators or consumer advocates, and whether or not based on scientific evidence, can result in safety alerts, product recalls, governmental investigations, regulatory action on the part of the FDA (or its counterpart in other countries), private claims and lawsuits, payment of fines and settlements, declining sales and reputational damage. These circumstances can also result in damage to brand image, brand equity and consumer trust in the Company's products. Product recalls have in the past, and could in the future, prompt government investigations and inspections, the shutdown of manufacturing facilities, continued product shortages and related sales declines, significant remediation costs, reputational damage, possible civil penalties and criminal prosecution.",
+      "## Changes in tax laws or exposures to additional tax liabilities could negatively impact the Company's operating results."
+    ]
+  },
+  "esg": {
+    "employee_count": 126400
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "8 negative vs 6 positive keywords."
+  }
+}

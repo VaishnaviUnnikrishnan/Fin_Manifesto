@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "2005",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": null,
+    "operating_income": null,
+    "eps": null,
+    "total_assets": null,
+    "total_liabilities": null,
+    "total_equity": null,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": null,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "and Item 7 Management's Discussion and Analysis of Financial Condion and Results of Operaons, each of which are included elsewhere in this Annual Report.",
+      "## Oracle Applicaons and Infrastructure Technologies",
+      "Oracle's  comprehensive  porolio  of  applicaons  and  infrastructure  technologies  is  designed  to  address  an  organizaon's  IT  environment  needs  including business process, infrastructure and applicaons development requirements, among others. Oracle technologies are based upon industry standards and are designed  to  be  enterprise-grade,  reliable,  scalable  and  secure.  Oracle  applicaons  and  infrastructure  technologies  including  database  and  middleware soware as well as enterprise applicaons, virtualizaon, clustering, large-scale systems management and related infrastructure products and services are the building  blocks  of  Oracle  Cloud  Services,  our  partners'  cloud  services,  and  our  customers'  cloud  IT  environments.  Oracle  applicaons  and  infrastructure offerings are marketed and sold through our cloud and license, hardware, and services businesses and are delivered through the Oracle Cloud, or through other IT deployment models including cloud-based, hybrid and on-premise deployments. We believe Oracle applicaons and infrastructure offerings enable flexibility, interoperability and choice to best meet customer IT needs.",
+      "We believe that our Oracle Cloud Services  offerings  are  opportunies  for  us  to  connue  to  expand  our  cloud  and  license  business.  We  believe  that  our customers increasingly recognize the value of access to the latest versions of Oracle cloud-based applicaons and infrastructure capabilies via a lower cost, rapidly deployable, flexible and interoperable services model that Oracle provisions, manages, upgrades and maintains on our customers' behalf. We believe that we can market and sell our Oracle SaaS and OCI offerings together to help new and exisng customers migrate their extensive installed base of onpremise and cloud-based applicaons and infrastructure",
+      "technologies to the Oracle Cloud, and we believe we are in the early stages of what we expect will be a material migraon of our exisng Oracle customer base from on-premise applicaons and infrastructure products and services to the Oracle Cloud. In addion, we also believe we can market our Oracle SaaS and OCI services to a broader ecosystem of small and medium-sized businesses, non-IT lines of business purchasers, developers and partners due to the highly available, intuive design, ease of access, low touch and low cost characteriscs of the Oracle Cloud.",
+      "In recent periods, customer demand for our applicaons and infrastructure technologies delivered through our Oracle Cloud Services deployment models has increased. To address customer demand and enable customer choice, we have introduced certain programs for customers to pivot their applicaons and infrastructure licenses and license support contracts to the Oracle Cloud for new deployments and to migrate to and expand with the Oracle Cloud for their exisng  workloads.  The  proporon  of  our  cloud  services  and  license  support  revenues  relave  to  our  cloud  license  and  on-premise  license  revenues, hardware revenues and services revenues has increased and our cloud services and license support revenues represented 71% of our total revenues during each of fiscal 2022 and 2021 and 70% of our total revenues during fiscal 2020. We expect these trends to connue.",
+      "Oracle applicaons technologies are marketed, sold, delivered and supported through our cloud and license business. Our applicaons cloud services and license  support  revenues  represented  42%,  41%  and  40%  of  our  total  cloud  services  and  license  support  revenues  during  fiscal  2022,  2021  and  2020, respecvely. Oracle applicaons offerings include our Oracle Cloud SaaS offerings, which are available for customers as a subscripon, and Oracle applicaons license offerings, which are available for customers to purchase for use within the Oracle Cloud, and other cloud-based and on-premise IT environments, and include the opon to purchase related license support. Regardless of the deployment model selected, our applicaons technologies are designed to reduce the risk,  cost  and  complexity  of  our  customers'  IT  infrastructures,  while  supporng  customer  choice  with  flexible  deployment  models  that  readily  enable performance, agility, compability and extendibility. Our applicaons technologies are generally designed using industry standard architectures to manage and  automate  core  business  funcons  across  the  enterprise,  as  well  as  to  help  customers  differenate  and  innovate  in  those  processes  unique  to  their industries or organizaons. We offer applicaons that are deployable to meet several business automaon requirements across a broad range of industries. We  also  offer  industry-specific  applicaons,  which  provide  soluons  to  customers  in  the  automove,  communicaons,  construcon  and  engineering, consumer goods, energy and water, financial  services,  food  and  beverage,  government  and  educaon,  healthcare,  high  technology,  hospitality,  industrial manufacturing,  life  sciences,  media  and  entertainment,  oil  and  gas,  professional  services,  retail,  travel  and  transportaon,  and  wholesale  distribuon industries, among others.",
+      "## Oracle Cloud Soware-as-a-Service (SaaS)",
+      "Oracle's  broad  spectrum  of  Oracle  Cloud  SaaS  offerings  provides  customers  a  choice  of  soware  applicaons  that  are  delivered  via  a  cloud-based  IT environment that we deploy, manage, upgrade and support, and that customers purchase by entering into a subscripon agreement with us for a stated period. Customers access Oracle Cloud SaaS offerings ulizing common web browsers via a broad spectrum of devices. Our SaaS offerings are built upon open industry standards such as SQL, Java and HTML5 for easier applicaon accessibility, integraon and development. Our SaaS offerings represent an industry leading business innovaon plaorm, leveraging Oracle's Next-Generaon Cloud Infrastructure, and include a broad suite of modular, next generaon cloud soware applicaons spanning all core business funcons including, among others:",
+      "- Oracle  Fusion  Cloud  Enterprise  Resource  Planning  (ERP),  which  is  designed  to  be  a  complete,  global  and  integrated  ERP  soluon  to  help organizaons improve decision making and workforce producvity, and to opmize back-office operaons by ulizing a single data and security model with a common user interface;"
+    ]
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "8 negative vs 6 positive keywords."
+  }
+}

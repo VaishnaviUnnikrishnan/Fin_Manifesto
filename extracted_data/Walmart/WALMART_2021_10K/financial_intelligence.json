@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "2020",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": 9,
+    "operating_income": null,
+    "eps": null,
+    "total_assets": null,
+    "total_liabilities": null,
+    "total_equity": 87531,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": null,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "\" under the sub-caption 'Legal, Tax, Regulatory, Compliance, Reputational and Other Risks\".",
+      "Our commitment to help people around the world save money and live better is delivered by our associates who make the difference for our customers every day. As of the end of fiscal 2021, we employed more than 2.3 million associates worldwide, with 1.6 million associates in the U.S. and 0.7 million associates internationally. In the U.S., approximately 94% of these associates are hourly and approximately 64% are full-time.",
+      "We believe the strength of our workforce is a significant contributor to our success. Walmart is a place of opportunity, not only as a foundational entry point to develop critical skills that are relevant for a variety of careers, but also a place where people can grow in their careers across our global omni-channel business. As customer demands and technology change the nature of work, we need to attract, develop and retain associates to thrive in an ever-changing omni-channel environment. Approximately 75% of our U.S. salaried store, club and supply chain management started their careers in hourly positions. We believe our focus on improving career paths for our associates through robust training, competitive wages, new ways of working, and opportunities for advancement has improved turnover in the U.S. over the past few years.",
+      "Our workforce strategy includes the following strategic priorities:",
+      "Inclusion -Build a Walmart for everyone: a diverse, equitable and inclusive company, where associates' ideas and opinions matter . We are focused on creating an inclusive culture and a diverse associate base, where all associates believe they belong and are empowered to be themselves, which we believe is important in serving our customers now and in the future. Management provides recurring culture, diversity, equity and inclusion updates to senior leadership, including our President and CEO, and the Compensation, Management and Development Committee of the Board of Directors. Of the more than 2.3 million associates employed worldwide, 54% identify as women. In the U.S., 47% of the 1.6 million associates identify as ethnically diverse.",
+      "We review our processes regarding our commitment to fair-pay practices. We are committed to creating a performance culture where associates are rewarded based on meaningful factors such as qualifications, experience, performance and the type of work they do.",
+      "To build a company where associates feel valued and heard, we gather and respond to associates' feedback in a variety of ways, including but not limited to an anonymous, periodic, formal, associate engagement survey, our Open Door process, and one-on-one interactions. Management reviews the results of feedback obtained from our formal associate engagement survey. Feedback and suggestions received through these channels have led to meaningful changes in our business, including a new U.S. attendance policy, for example.",
+      "Well-being -Focus on the physical, emotional, and financial well-being of our associates. We invest in our associates by offering competitive wages including bonuses based on Company performance, as well as a broad range of benefits that vary based on customary local practices and statutory requirements and believe these investments in our associates are important to our future. In the U.S., we offer affordable healthcare coverage to our full-time and eligible part-time associates, as well as Company paid benefits such as a store discount card or Sam's Club membership, 401(k) match, maternity leave, a paid parental leave program to all full-time associates, paid time off, Associate Stock Purchase Plan match, life insurance and behavioral health services. Certain information relating to retirement-related benefits we provide to our associates is included in Note 11 to our Consolidated Financial Statements.",
+      "In fiscal 2021, we added incremental benefits to support associate health and well-being during the COVID-19 pandemic. We provided extra pay and benefits, including special cash bonuses totaling $1.6 billion, and the introduction of the COVID-19 Emergency Leave Policy in the U.S. See \"COVID-19 Updates\" in Management's Discussion and Analysis for additional information regarding our response to the COVID-19 pandemic.",
+      "Growth -Provide ongoing growth, development and learning opportunities for associates and continue to attract talent with new skills. To help associates acquire the experiences and skills needed for success in the jobs of today and tomorrow, we have invested in their development - including new roles and career paths, cross-training, on-the-job coaching, and formal, classroom-style training such as Walmart Academy in the U.S. We also provide access to educational opportunities for our eligible associates through our Live Better U program, which provides a pathway to earn a high school diploma at no cost or a college degree for $1 a day, as well as multiple digital learning opportunities."
+    ]
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "8 negative vs 7 positive keywords."
+  }
+}

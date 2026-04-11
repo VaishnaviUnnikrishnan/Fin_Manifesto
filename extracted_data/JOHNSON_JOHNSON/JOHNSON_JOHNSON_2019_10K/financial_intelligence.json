@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "2019",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": 77681,
+    "net_income": null,
+    "operating_income": null,
+    "eps": 0.4,
+    "total_assets": 157728,
+    "total_liabilities": 98257,
+    "total_equity": null,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": null,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "The Company faces a number of uncertainties and risks that are difficult to predict and many of which are outside of the Company's control. In addition to the other information in this report and the Company's other filings with the SEC, investors should consider carefully the factors set forth below. Investors should be aware that it is not possible to predict or identify all such factors and that the following is not meant to be a complete discussion of all potential risks or uncertainties. If known or unknown risks or uncertainties materialize, the Company's business, results of operations or financial condition could be adversely affected, potentially in a material way.",
+      "## Global sales in the Company's pharmaceutical and medical devices segments may be negatively impacted by healthcare reforms and increasing pricing pressures.",
+      "Sales of the Company's pharmaceutical and medical device products are significantly affected by reimbursements by third-party payers such as government healthcare programs, private insurance plans and managed care organizations. As part of various efforts to contain healthcare costs, these payers are putting downward pressure on prices at which products will be reimbursed. In the U.S., increased purchasing power of entities that negotiate on behalf of Medicare, Medicaid, and private sector beneficiaries, in part due to continued consolidation among health care providers, could result in further pricing pressures. In addition, increased political scrutiny could result in additional pricing pressures. Outside the U.S., numerous major markets, including the EU and Japan, have pervasive government involvement in funding healthcare and, in that regard, directly or indirectly impose price controls, limit access to, or reimbursement for, the Company's products, or reduce the value of its intellectual property protection.",
+      "## The Company is subject to significant legal proceedings that can result in significant expenses, fines and reputational damage.",
+      "In the ordinary course of business, Johnson &amp; Johnson and its subsidiaries are subject to numerous claims and lawsuits involving various issues such as patent disputes, product liability and claims that their product sales, marketing and pricing practices violate various antitrust, unfair trade practices and/or consumer protection laws. The most significant of these proceedings are described in Note 21, 'Legal Proceedings' under Notes to the Consolidated Financial Statements included in Item 8 of this Report. Litigation, in general, and securities, derivative action, class action and multi-district litigation, in particular, can be expensive and disruptive. Some of these matters may include thousands of plaintiffs or may be determined to be class actions and may involve parties seeking large and/or indeterminate amounts, including punitive or exemplary damages, and may remain unresolved for several years. For example, the Company is a defendant in numerous lawsuits arising out of the use of body powders containing talc, primarily JOHNSONS ®  Baby Powder, and the Company's sale, manufacturing and marketing of opioids. While the Company believes it has substantial defenses in these matters, it is not feasible to predict the ultimate outcome of litigation. The Company could in the future be required to pay significant amounts as a result of settlements or judgments in these matters, potentially in excess of accruals, including matters where the Company could be held jointly and severally liable among other defendants. The resolution of, or increase in accruals for, one or more of these matters in any reporting period could have a material adverse effect on the Company's results of operations and cash flows for that period. Furthermore, as a result of cost and availability factors, effective November 1, 2005, the Company ceased purchasing third-party product liability insurance.",
+      "## Product reliability, safety and effectiveness concerns can have significant negative impacts on sales and results of operations, lead to litigation and cause reputational damage.",
+      "Concerns about product safety, whether raised internally or by litigants, regulators or consumer advocates, and whether or not based on scientific evidence, can result in safety alerts, product recalls, governmental investigations, regulatory action on the part of the FDA (or its counterpart in other countries), private claims and lawsuits, payment of fines and settlements, declining sales and reputational damage. These circumstances can also result in damage to brand image, brand equity and consumer trust in the Company's products. Product recalls have in the past, and could in the future, prompt government investigations and inspections, the shutdown of manufacturing facilities, continued product shortages and related sales declines, significant remediation costs, reputational damage, possible civil penalties and criminal prosecution.",
+      "## Changes in tax laws or exposures to additional tax liabilities could negatively impact the Company's operating results.",
+      "Changes in tax laws or regulations around the world could negatively impact the Company's effective tax rate and results of operations. A change in statutory tax rate in any country would result in the revaluation of the Company's deferred tax assets and liabilities related to that particular jurisdiction in the period in which the new tax law is enacted. This change would result in an expense or benefit recorded to the Company's Consolidated Statement of Earnings. The Company closely monitors these proposals as they arise in the countries where it operates. Changes to the statutory tax rate may occur at any time, and any related expense or benefit recorded may be material to the fiscal quarter and year in which the law change is enacted.",
+      "In fiscal year 2019, Switzerland enacted the Federal Act on Tax Reform and AHV Financing (TRAF) which became effective on January 1, 2020. As of December 29, 2019, certain cantons where the Company operates have not yet enacted portions of the tax reform as stipulated in the Swiss Federal law. These enactments and future possible guidance from the applicable taxing authorities may have a material impact on the Company's operating results."
+    ]
+  },
+  "esg": {
+    "employee_count": 132200
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "8 negative vs 5 positive keywords."
+  }
+}

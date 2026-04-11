@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "2016",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": null,
+    "operating_income": null,
+    "eps": null,
+    "total_assets": 4556,
+    "total_liabilities": null,
+    "total_equity": 1266,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": 34,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "The risks and uncertainties described below are not the only ones we face. If any of the following risks actually occurs, our business, financial condition or results of operations  could  be  materially  adversely  affected.  In  addition,  you  should  consider  the  interrelationship  and  compounding  effects  of  two  or  more  risks  occurring simultaneously.",
+      "## Intel Corporation's dominance of the microprocessor market and its aggressive business practices may limit our ability to compete effectively.",
+      "Intel  Corporation  has  been  the  market  share  leader  for  microprocessors  for  many  years.  Intel's  market  share,  margins  and  significant  financial  resources  enable  it  to market its products aggressively, to target our customers and our channel partners with special incentives and to influence customers who do business with us. These aggressive activities have in the past and are likely in the future to result in lower unit sales and a lower average selling price for many of our products and adversely affect our margins and profitability.",
+      "Intel  exerts  substantial  influence over computer manufacturers and their channels of distribution through various brand and other marketing programs. As a result of Intel's position in the microprocessor market, Intel has been able to control x86 microprocessor and computer system standards and benchmarks and to dictate the type of products the microprocessor market requires of us. Intel also dominates the computer system platform, which includes core logic chipsets, graphics chips, networking devices (wired  and  wireless),  non-volatile  storage  and  other  components  necessary  to  assemble  a  computer  system.  Additionally,  Intel  is  able  to  drive  de  facto  standards  and specifications for x86 microprocessors that could cause us and other companies to have delayed access to such standards.",
+      "Intel has substantially greater financial resources than we do and accordingly spends substantially greater amounts on marketing and research and development than we do. We expect Intel to maintain its market position and to continue to invest heavily in marketing, research and development, new manufacturing facilities and other technology companies. To the extent Intel manufactures a significantly larger portion of its microprocessor products using more advanced process technologies, or introduces competitive new products into the market before we do, we may be more vulnerable to Intel's aggressive marketing and pricing strategies for microprocessor products.",
+      "As long as Intel remains in this dominant position, we may be materially adversely affected by Intel's:",
+      "- business practices, including rebating and allocation strategies and pricing actions, designed to limit our market share and margins;",
+      "- product mix and introduction schedules;",
+      "- product bundling, marketing and merchandising strategies;",
+      "- exclusivity payments to its current and potential customers, retailers and channel partners;"
+    ]
+  },
+  "esg": {
+    "employee_count": 10100
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "8 negative vs 7 positive keywords."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "2013",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": 7,
+    "operating_income": null,
+    "eps": null,
+    "total_assets": null,
+    "total_liabilities": null,
+    "total_equity": 92463,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": 37141,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "The  following  discussion  of  \"Risk  Factors\"  identifies  factors  that  may  adversely  affect  our  business,  operations,  financial condition or future performance. This information should be read in conjunction with \"Management's Discussion and Analysis of Financial  Condition  and  Result  of  Operations\"  and  the  consolidated  financial  statements  and  related  notes.  The  following discussion of  risks  is  not  all-inclusive  but  is  designed  to  highlight  what  we  believe  are  the  material  factors  to  consider  when evaluating our business and expectations. These factors could cause our future results to differ materially from our historical results and from expectations reflected in forward-looking statements.",
+      "## We face significant competition that may reduce our profits.",
+      "We  face  significant  competition  in  our  industries.  The  rapid  development  of  new  technologies,  services  and  products  has eliminated  many  of  the  traditional  distinctions  among  wireless,  cable,  internet  and  local  and  long  distance  communication services and brought new competitors to our markets, including other telecommunications companies, cable companies, wireless service providers, satellite providers, technology companies and application and device providers. While these changes have enabled us to offer new types of products and services, they have also allowed other providers to broaden the scope of their own competitive offerings. If we are unable to compete effectively, we could experience lower than expected revenues and earnings.",
+      "Wireless service providers are significantly altering the financial relationships with their customers through commercial offers that vary service and device pricing, promotions, incentives and levels of service provided - in some cases specifically targeting our customers and putting pressure on pricing and margins. In addition, the wireless industry's customer growth rate could moderate in comparison to historical growth rates, leading to increased competition for customers. Our ability to compete effectively will depend on, among other things, our network quality, capacity and coverage, the pricing of our products and services, the quality of our customer service, our development of new and enhanced products and services, the reach and quality of our sales and distribution channels, our ability to market our products and services effectively and our capital resources. It will also depend on how successfully we anticipate and respond to various factors affecting our industries, including new technologies and business models,  changes  in  consumer  preferences  and  demand  for  existing  services,  demographic  trends  and  evolving  economic conditions,  including  inflation.  If  we  are  not  able  to  respond  successfully  to  these  competitive  challenges,  our  results  of operations and financial condition could be adversely impacted. In addition, a projected sustained decline in a reporting unit's revenues and earnings could have a significant negative impact on its fair value and result in an impairment charge, which could have an adverse impact on our results of operations.",
+      "If we are not able to take advantage of developments in technology and address changing consumer demand on a timely basis, or if the deployment of our 5G network is delayed or hindered for any reason, we",
+      "## may experience a decline in the demand for our services, be unable to implement our business strategy and experience reduced profits.",
+      "Our  industries  are  rapidly  changing  as  new  technologies  are  developed  that  offer  consumers  an  array  of  choices  for  their communications needs and allow new entrants into the markets we serve. In order to grow and remain competitive, we will need to adapt to future changes in technology, enhance our existing offerings and introduce new offerings to address our customers' changing  demands.  If  we  are  unable  to  meet  future  challenges  from  competing  technologies  on  a  timely  basis  or  at  an acceptable cost, we could lose customers to our competitors. We may not be able to accurately predict technological trends or the success of new services in the market. If our new services fail to gain acceptance in the marketplace, or if costs associated with the implementation and introduction of these services materially increase, our ability to retain and attract customers could be adversely affected.",
+      "In addition, the deployment of our 5G network is subject to a variety of risks, including those related to equipment and spectrum availability, unexpected costs, and regulatory matters that could cause deployment delays or network performance issues. These issues  could  result  in  significant  costs,  put  us  at  a  competitive  disadvantage,  or  reduce  the  anticipated  benefits  of  the enhancements to our networks.",
+      "As  we  introduce  new  offerings  and  technologies,  such  as  5G  technology,  we  must  phase  out  outdated  and  unprofitable technologies and services. If we are unable to do so on a cost-effective basis, we could experience reduced profits. In addition, there could be legal or regulatory restraints on our ability to phase out current services.",
+      "## Adverse conditions in the U.S. and international economies could impact our results of operations and financial condition."
+    ]
+  },
+  "esg": {
+    "employee_count": 117100
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "8 negative vs 7 positive keywords."
+  }
+}

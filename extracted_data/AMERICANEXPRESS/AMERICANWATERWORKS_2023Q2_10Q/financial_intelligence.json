@@ -1,0 +1,31 @@
+{
+  "company": "",
+  "year": "2022",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": 6,
+    "operating_income": 432,
+    "eps": null,
+    "total_assets": 254,
+    "total_liabilities": 25,
+    "total_equity": null,
+    "total_debt": null,
+    "cash_and_equivalents": 794,
+    "operating_cash_flow": 714,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "In addition to the other information set forth in this report, readers should carefully consider the factors discussed in Item 1A-Risk Factors in the Form 10-K, and in the Company's other filings with the SEC, which could materially affect the Company's business, financial condition, cash flows or future results. There have been no material changes from the risk factors previously disclosed in Item 1A-Risk Factors in the Form 10-K."
+    ]
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "neutral",
+    "justification": "Balanced or inconclusive tone."
+  }
+}

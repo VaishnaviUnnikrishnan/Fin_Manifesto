@@ -1,0 +1,31 @@
+{
+  "company": "",
+  "year": "2017",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": 6,
+    "operating_income": null,
+    "eps": null,
+    "total_assets": 204522,
+    "total_liabilities": null,
+    "total_equity": 80822,
+    "total_debt": null,
+    "cash_and_equivalents": 487,
+    "operating_cash_flow": null,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      ",\" and that we may discuss in Management's Discussions and Analysis of Financial Condition and Results of Operations and in risks that may be discussed under \"Part II, Item 1A. Risk Factors\" and \"Part I,"
+    ]
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "neutral",
+    "justification": "Balanced or inconclusive tone."
+  }
+}

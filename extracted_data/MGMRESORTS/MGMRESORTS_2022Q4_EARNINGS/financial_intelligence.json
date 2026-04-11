@@ -1,0 +1,29 @@
+{
+  "company": "",
+  "year": "2022",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": 1841791,
+    "net_income": 1,
+    "operating_income": null,
+    "eps": null,
+    "total_assets": null,
+    "total_liabilities": null,
+    "total_equity": 5210123,
+    "total_debt": null,
+    "cash_and_equivalents": 5911893,
+    "operating_cash_flow": null,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": []
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "positive",
+    "justification": "6 positive vs 3 negative keywords."
+  }
+}
