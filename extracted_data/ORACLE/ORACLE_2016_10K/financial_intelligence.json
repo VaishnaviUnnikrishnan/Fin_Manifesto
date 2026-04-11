@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "2015",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": 139,
+    "operating_income": null,
+    "eps": null,
+    "total_assets": null,
+    "total_liabilities": null,
+    "total_equity": 47790,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": 13561,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "We operate in rapidly changing economic and technological environments that present numerous risks, many of which are driven by factors that we cannot control or predict. The following discussion, as well as our 'Critical Accounting Policies and Estimates' discussion in Management's Discussion and Analysis of Financial Condition and Results of Operations (Item 7), highlights some of these risks. The risks described below are not exhaustive and you should carefully consider these risks and uncertainties before investing in our securities.",
+      "Our Oracle Cloud strategy, including our Oracle Software as a Service (SaaS), Platform as a Service (PaaS), Infrastructure as a Service (IaaS) and Data as a Service (DaaS) offerings, may adversely affect our revenues and profitability. We offer customers a full range of consumption models, including the deployment of our products via our cloud-based SaaS, PaaS, IaaS and DaaS offerings. These business models continue to evolve, and we may not be able to compete effectively, generate significant revenues or maintain the profitability of our cloud offerings. Additionally, the increasing prevalence of cloud and SaaS delivery models offered by us and our competitors may unfavorably impact the pricing of our on-premise enterprise software offerings and our cloud offerings, and has a dampening impact on overall demand for our on-premise software product and service offerings, which has reduced and could continue to reduce our revenues and profitability, at least in the near term. If we do not successfully execute our cloud computing strategy or anticipate the cloud computing needs of our customers, our reputation as a cloud services provider could be harmed and our revenues and profitability could decline.",
+      "As customer demand for our cloud offerings increases, we experience volatility in our reported revenues and operating results due to the differences in timing of revenue recognition between our new software licenses and hardware arrangements relative to our cloud offering arrangements. Customers generally purchase our cloud offerings on a subscription basis and revenues from these offerings are generally recognized ratably over the terms of the subscriptions. The deferred revenue that results from sales of our cloud offerings may prevent any deterioration in sales activity associated with our cloud offerings from becoming immediately observable in our consolidated statement of operations. This is in contrast to revenues associated with our new software licenses arrangements whereby new software licenses revenues are generally recognized in full at the time of delivery of",
+      "the related software licenses. We incur certain expenses associated with the infrastructures and marketing of our cloud offerings in advance of our ability to recognize the revenues associated with these offerings.",
+      "We have also acquired a number of cloud computing companies, and the integration of these companies into our Oracle Cloud strategy may not be as efficient or scalable as anticipated, which could adversely affect our ability to fully realize the benefits anticipated from these acquisitions.",
+      "Our success depends upon our ability to develop new products and services, integrate acquired products and services and enhance our existing products and services. Rapid technological advances, changing delivery models and evolving standards in computer hardware and software development and communications infrastructure, changing and increasingly sophisticated customer needs and frequent new product introductions and enhancements characterize the industries in which we compete. If we are unable to develop new or sufficiently differentiated products and services, enhance and improve our product offerings and support services in a timely manner or position and price our products and services to meet demand, customers may not purchase or subscribe to our software, hardware or cloud offerings or renew software support, hardware support or cloud subscriptions contracts. Renewals of these contracts are important to the growth of our business. In addition, we cannot provide any assurance that the standards on which we choose to develop new products will allow us to compete effectively for business opportunities in emerging areas.",
+      "We have continued to refresh and release new offerings of our cloud and on-premise software and hardware products and services, including our Database Multitenant, Database In-Memory, SaaS, PaaS, IaaS, DaaS and Oracle Engineered Systems offerings. Our business may be adversely affected if:",
+      "- we do not continue to develop and release these or other new or enhanced products and services within the anticipated time frames;",
+      "- there is a delay in market acceptance of a new, enhanced or acquired product line or service;",
+      "- there are changes in information technology (IT) trends that we do not adequately anticipate or address with our product development efforts;"
+    ]
+  },
+  "esg": {
+    "employee_count": 136000
+  },
+  "management_tone": {
+    "sentiment": "neutral",
+    "justification": "Balanced or inconclusive tone."
+  }
+}

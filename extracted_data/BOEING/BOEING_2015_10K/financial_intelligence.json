@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "1995",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": null,
+    "operating_income": null,
+    "eps": null,
+    "total_assets": null,
+    "total_liabilities": null,
+    "total_equity": 6335,
+    "total_debt": null,
+    "cash_and_equivalents": 11302,
+    "operating_cash_flow": 9363,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "An investment in our common stock or debt securities involves risks and uncertainties and our actual results and future trends may differ materially from our past or projected future performance. We urge investors to consider carefully the risk factors described below in evaluating the information contained in this report.",
+      "## Our Commercial Airplanes business depends heavily on commercial airlines, and is subject to unique risks.",
+      "Market conditions have a significant impact on demand for our commercial aircraft. The commercial aircraft market is predominantly driven by longterm  trends  in  airline  passenger  and  cargo  traffic.  The  principal  factors  underlying  long-term  traffic  growth  are  sustained  economic  growth  and political stability both in developed and emerging markets. Demand for our commercial aircraft is further influenced by airline profitability, availability of  aircraft  financing,  world  trade  policies,  government-to-government  relations,  technological  changes,  price  and  other  competitive  factors,  fuel prices,  terrorism,  epidemics  and  environmental  regulations.  Traditionally,  the  airline  industry  has  been  cyclical  and  very  competitive  and  has experienced significant profit swings and constant challenges to be more cost competitive. In addition, availability of financing to non-U.S. customers depends in part on the Export-Import Bank of the United States. Significant deterioration in the global economic environment, the airline industry generally, or in the financial stability of one or more of our major customers could result in fewer new orders for aircraft or could cause customers to seek to  postpone  or  cancel  contractual  orders  and/or  payments  to  us,  which  could  result  in  lower  revenues,  profitability  and  cash  flows  and  a reduction in our contractual backlog. In addition, because our commercial aircraft backlog consists of aircraft scheduled for delivery over a period of several years, any of these macroeconomic, industry or customer impacts could unexpectedly affect deliveries over a long period.",
+      "We enter into firm fixed-price aircraft sales contracts with indexed price escalation clauses which could subject us to losses if we have cost overruns or if increases in our costs exceed the applicable escalation rate. Commercial aircraft sales contracts are often entered into years before the aircraft are delivered. In order to account for economic fluctuations between the contract date and delivery date, aircraft pricing generally consists of a fixed amount as modified  by  price  escalation  formulas  derived  from  labor,  commodity  and  other  price  indices.  Our  revenue  estimates  are  based  on current expectations with respect to these escalation formulas, but the actual escalation amounts are outside of our control. Escalation factors can fluctuate  significantly  from  period  to  period.  Changes  in  escalation  amounts  can  significantly  impact  revenues  and  operating  margins  in  our Commercial Airplanes business.",
+      "We derive a significant portion of our revenues from a limited number of commercial airlines. We can make no assurance that any customer will exercise purchase options, fulfill existing purchase commitments or purchase additional products or services from us. In addition, fleet decisions, airline consolidations or financial challenges involving any of our major commercial airline customers could significantly reduce our revenues and limit our opportunity to generate profits from those customers.",
+      "## Our Commercial Airplanes business depends on our ability to maintain a healthy production system, achieve planned production rate targets, successfully develop new aircraft or new derivative aircraft, and meet or exceed stringent performance and reliability standards.",
+      "The commercial aircraft business is extremely complex, involving extensive coordination and integration with U.S and non-U.S. suppliers, highlyskilled labor from thousands of employees and other partners, and stringent regulatory requirements and performance and reliability standards. In addition, the introduction of new aircraft programs and/or derivatives, such as the 787-10, 737 MAX and 777X, involves increased risks associated with meeting development, testing, production and certification schedules. As",
+      "a  result,  our  ability  to  deliver  aircraft  on  time,  satisfy  regulatory  and  customer  requirements,  and  achieve  or  maintain,  as  applicable,  program profitability is subject to significant risks.",
+      "We must meet planned production rate and productivity improvement targets in order to satisfy customer demand and maintain our profitability. We continue to increase production rates for the 737, 767 and 787 programs, while at the same time engaging in significant ongoing development of the 787-10, 737 MAX and 777X aircraft. In addition, we continue to seek opportunities to reduce the costs of building our aircraft, including working with our  suppliers  to  reduce  supplier  costs,  identifying  and  implementing  productivity  improvements,  and  optimizing  how  we  manage  inventory.  If production rate ramp-up efforts at any of our commercial aircraft assembly facilities are delayed or if our suppliers cannot timely deliver components to us at the cost and rates necessary to achieve our targets, we may be unable to meet delivery schedules and the financial performance of one or more of our programs may suffer.",
+      "Operational  challenges  impacting  the  production  system  for  one  or  more  of  our  commercial  aircraft  programs  could  result  in  production  delays and/or  failure  to  meet  customer  demand  for  new  aircraft,  either  of  which  would  negatively  impact  our  revenues  and  operating  margins. Our commercial aircraft production system is extremely complex. Operational issues, including delays or defects in supplier components, failure to meet internal performance plans, or delays or failures to achieve required regulatory certifications, could result in significant out-of-sequence work and increased production costs, as well as delayed deliveries to customers, impacts to aircraft performance and/or increased warranty or fleet support costs. Further, if we cannot efficiently and cost-effectively incorporate design changes into early build 787 aircraft, we may face further profitability pressures on this program."
+    ]
+  },
+  "esg": {
+    "employee_count": 61000
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "8 negative vs 7 positive keywords."
+  }
+}

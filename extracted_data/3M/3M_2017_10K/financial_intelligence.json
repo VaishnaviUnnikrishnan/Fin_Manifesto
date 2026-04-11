@@ -1,0 +1,29 @@
+{
+  "company": "3M COMPANY",
+  "year": "1934",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": 9,
+    "operating_income": 7820,
+    "eps": null,
+    "total_assets": null,
+    "total_liabilities": null,
+    "total_equity": null,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": 6240,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": []
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "neutral",
+    "justification": "Balanced or inconclusive tone."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "company": "The Coca-Cola Company",
+  "year": "1995",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": 4,
+    "operating_income": null,
+    "eps": null,
+    "total_assets": 203706,
+    "total_liabilities": null,
+    "total_equity": 85937,
+    "total_debt": null,
+    "cash_and_equivalents": 1854,
+    "operating_cash_flow": null,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      ",\" and may discuss in Management's Discussio n and Analysis of Financial Condition and Results of Operations incorporated by reference in our Annual Reports on Form 10-K and appearing in our Quarterly Reports on Form 10-Q. In addition, from time to time, we may disclose additional risk factors and other risks in our Quarterly Reports on Form 10-Q and disclose other risks in other reports filed with the SEC. Investors and other readers are urged to consider all of these risks, uncertainties and other factors carefully in evaluating the forwardlooking statements.",
+      "Forward-looking statements that we make or that are made by others on our behalf are based on a knowledge of our business and the environment in which we operate and assumptions that we believe to be reasonable at the time such forward-looking statements are made. However, as a consequence of the factors described above, the other risks, uncertainties and factors we disclose below and in the other reports mentioned above, other risks not known to us at this time, changes in facts, assumptions not being realized or other circumstances, our actual results may differ materially from those discussed in or implied or contemplated by such forward-looking statements. Consequently, this cautionary statement qualifies all of the forward-looking statements we make or that are made on our behalf, including those made herein and that are incorporated by reference herein. We cannot assure the reader that the results or developments expected or anticipated by us will be realized or, even if substantially realized, that those results or developments will result in the expected consequences for us or affect us, our business, our operations or our operating results in the manner we expect. We caution readers not to place undue reliance on such forwardlooking statements, which speak only as of their dates. We undertake no obligation to update any of the forward-looking statements to reflect subsequent events or circumstances except to the extent required by applicable law.",
+      "Wal-Mart Stores, Inc. (\"Walmart,\" the \"Company\" or \"we\") helps people around the world save money and live better - anytime and anywhere - in retail stores or through our e-commerce and mobile capabilities. Through innovation, we are striving to create a customer-centric experience that seamlessly integrates digital and physical shopping. Physical retail encompasses our brick and mortar presence in each market where we operate. Digital retail is comprised of our e-commerce websites and mobile commerce applications. Each week, we serve nearly 260 million customers who visit our over 11,000 stores under 72 banners in 27 countries and e-commerce websites in 11 countries.",
+      "Our strategy is to lead on price, invest to differentiate on access, be competitive on assortment and deliver a great experience. Leading on price is designed to earn the trust of our customers every day by providing a broad assortment of quality merchandise and services at everyday low prices (\"EDLP\"), while fostering a culture that rewards and embraces mutual respect, integrity and diversity. EDLP is our pricing philosophy under which we price items at a low price every day so our customers trust that our prices will not change under frequent promotional activity. Price leadership is core to who we are. Everyday low cost (\"EDLC\") is our commitment to control expenses so those cost savings can be passed along to our customers. Our digital and physical presence provides customers access to our broad assortment anytime and anywhere. We strive to give our customers and members a great digital and physical shopping experience.",
+      "Our operations comprise three reportable segments: Walmart U.S., Walmart International and Sam's Club.  Our fiscal year ends on January 31 for our United States (\"U.S.\") and Canadian operations. We consolidate all other operations generally using a one-month lag and on a calendar basis. Our discussion is as of and for the fiscal years ended January 31, 2015 (\"fiscal 2015 \"), January 31, 2014 (\"fiscal 2014 \") and January 31, 2013 (\"fiscal 2013 \"). During fiscal 2015 , we generated total revenues of $ 485.7 billion , which was primarily comprised of net sales of $482.2 billion .",
+      "We maintain our principal offices at 702 S.W. 8th Street, Bentonville, Arkansas 72716, USA. Our common stock trades on the New York Stock Exchange under the symbol \"WMT.\"",
+      "Although Walmart was incorporated in Delaware in October 1969, the businesses conducted by our founders began in 1945 when Sam M. Walton opened a franchise Ben Franklin variety store in Newport, Arkansas. In 1946, his brother, James L. Walton, opened a similar store in Versailles, Missouri. Until 1962, our founders' bus iness was devoted entirely to the operation of variety stores. In that year, the first Wal-Mart Discount City, which was a discount store, opened in Rogers, Arkansas. In 1983, we opened our first three Sam's Clubs, and in 1988, we opened our first supercenter. In 1998, we opened our first Neighborhood Market.",
+      "In 1991, we began our first international initiative when we entered into a joint venture in Mexico. Since then, our international presence has continued to expand and as of January 31, 2015 , our Walmart International segment conducted business in 26 countries.",
+      "In 2000, we began our first digital initiative by creating the walmart.com retail website. Since then, our digital presence has continued to grow and as of January 31, 2015 , we operated e-commerce websites in 11 countries, providing access to Walmart and our various brands around the world.",
+      "## WAL-MART STORES, INC. ANNUAL REPORT ON FORM 10-K FOR THE FISCAL YEAR ENDED JANUARY 31, 2015"
+    ]
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "neutral",
+    "justification": "Balanced or inconclusive tone."
+  }
+}

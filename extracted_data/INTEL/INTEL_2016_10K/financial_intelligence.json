@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "2016",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": 35,
+    "net_income": null,
+    "operating_income": 12874,
+    "eps": 69.0,
+    "total_assets": 1,
+    "total_liabilities": null,
+    "total_equity": null,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": 21808,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "The following risks could materially and adversely affect our business, financial condition, and results of operations, and the trading price of our common stock could decline. These risk factors do not identify all risks that we face; our operations could also be affected by factors that are not presently known to us or that we currently consider to be immaterial to our operations. Due to risks and uncertainties, known and unknown, our past financial results may not be a reliable indicator of future performance, and historical trends should not be used to anticipate results or trends in future periods. Refer also to the other information set forth in this Annual Report on Form 10-K, including \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and our financial statements and the related notes.",
+      "## Changes in product demand can adversely affect our financial results.",
+      "Demand for our products is variable and hard to predict. Changes in the demand for our products may reduce our revenue, increase our costs, lower our gross margin percentage, or require us to write down the value of our assets. Our platform products are used across different market segments, and demand for our platforms may vary within or among our client computing, data center, Internet of Things, and other market segments. It is difficult to anticipate the impact of these changes, as demand may increase in one or more market segments while decreasing in others. Important factors that could lead to variation in the demand for our products include changes in:",
+      "- business conditions, including downturns in the computing industry, or in the global or regional economies;",
+      "- consumer confidence or income levels caused by changes in market conditions, including changes in government borrowing, taxation, or spending policies; the credit market; or expected inflation, employment, and energy or other commodity prices;",
+      "- the level of our customers' inventories;",
+      "- competitive and pricing pressures, including actions taken by competitors;",
+      "- market acceptance and industry support of our new and maturing products; and",
+      "- the technology supply chain, including supply constraints caused by natural disasters or other events.",
+      "We face significant competition. The industry in which we operate is highly competitive and subject to rapid technological and market developments, changes in industry standards, changes in customer needs, and frequent product introductions and improvements. If we do not anticipate and respond to these developments, our competitive position may weaken, and our products or technologies might be uncompetitive or obsolete. Additionally, a number of business combinations, including mergers, asset acquisitions and strategic partnerships, in the semiconductor industry have occurred over the last several years, and more could occur in the future. Consolidation in the industry could lead to fewer customers, partners or suppliers, any of which could negatively affect our financial results."
+    ]
+  },
+  "esg": {
+    "employee_count": 15000
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "8 negative vs 7 positive keywords."
+  }
+}

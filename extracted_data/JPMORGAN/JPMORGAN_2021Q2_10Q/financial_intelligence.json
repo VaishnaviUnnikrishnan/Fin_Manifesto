@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "2020",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": 30479,
+    "net_income": 11948,
+    "operating_income": null,
+    "eps": 3.78,
+    "total_assets": 494305,
+    "total_liabilities": 3397870,
+    "total_equity": null,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": null,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "The following discussion supplements the discussion of risk factors affecting the Firm as set forth in Part I, Item 1A: Risk Factors on pages 8-32 of JPMorgan Chase's 2020 Form 10-K. The discussion of risk factors, as so supplemented, sets forth the material risk factors that could affect JPMorgan Chase's financial condition and operations. Readers should not consider any descriptions of such factors to be a complete set of all potential risks that could affect the Firm.",
+      "## The COVID-19 pandemic has caused and is causing significant harm to the global economy and could further negatively affect certain of JPMorgan Chase's businesses.",
+      "On March 11, 2020, the World Health Organization declared the outbreak of a strain of novel coronavirus disease, COVID-19, to be a global pandemic. The COVID-19 pandemic and governmental responses to the pandemic led to the institution of social distancing and shelter-in-place requirements in certain areas of the U.S. and other countries resulting in ongoing severe impacts on global economic conditions, including:",
+      "- significant disruption and volatility in the financial markets",
+      "- significant disruption of global supply chains, and",
+      "- closures of many businesses, leading to loss of revenues and increased unemployment.",
+      "A prolongation or worsening of the pandemic, or the emergence of other diseases that give rise to similar effects, could deepen the adverse impact on the global economy.",
+      "The adverse economic conditions caused by the pandemic have had a negative impact on certain of JPMorgan Chase's businesses and results of operations, including:",
+      "- reduction in demand for certain products and services from JPMorgan Chase's clients and customers, resulting in lower revenue, and",
+      "- increases in the allowance for credit losses."
+    ]
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "7 negative vs 5 positive keywords."
+  }
+}

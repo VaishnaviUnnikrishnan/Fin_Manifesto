@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "1995",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": 7,
+    "operating_income": null,
+    "eps": null,
+    "total_assets": 198825,
+    "total_liabilities": null,
+    "total_equity": 80535,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": null,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      ",\" and that we may discuss in Management's Discussions and Analyses of Financial Condition and Results of Operations incorporated by reference in our Annual Reports on Form 10-K and appearing in our Quarterly Reports on Form 10-Q or may otherwise disclose in our Quarterly Reports on Form 10-Q and other reports filed with the SEC. Investors and other readers are urged to consider all of these risks, uncertainties and other factors carefully in evaluating our forward-looking statements.",
+      "The forward-looking statements that we make or made by others on our behalf are based on our knowledge of our business and our operating environment and assumptions that we believe to be reasonable when such forward-looking statements are made. As a consequence of the factors described above, the other risks, uncertainties and factors we disclose below and in the other reports as mentioned above, other risks not known to us at this time, changes in facts, assumptions not being realized or other circumstances, our actual results may differ materially from those discussed in or implied or contemplated by our forward-looking statements. Consequently, this cautionary statement qualifies all forward-looking statements we make or that are made on our behalf, including those made herein and incorporated by reference herein. We cannot assure you that the results or developments expected or anticipated by us will be realized or, even if substantially realized, that those results or developments will result in the expected consequences for us or affect us, our business, our operations or our operating results in the manner or to the extent we expect. We caution readers not to place undue reliance on such forward-looking statements, which speak only as of their dates. We undertake no obligation to update any of the forward-looking statements to reflect subsequent events or circumstances except to the extent required by applicable law.",
+      "Wal-Mart Stores, Inc. (\"Walmart,\" the \"Company\" or \"we\") helps people around the world save money and live better - anytime and anywhere - in retail stores or through our e-commerce and mobile capabilities. Through innovation, we are striving to create a customer-centric experience that seamlessly integrates digital and physical shopping and saves time for our customers. Physical retail encompasses our brick and mortar presence in each market where we operate. Digital retail is comprised of our e-commerce websites and mobile commerce applications. Each week, we serve over 260 million customers who visit our 11,695 stores under 59 banners in 28 countries and e-commerce websites in 11 countries.",
+      "Our strategy is to lead on price, differentiate on access, be competitive on assortment and deliver a great experience. Leading on price is designed to earn the trust of our customers every day by providing a broad assortment of quality merchandise and services at everyday low prices (\"EDLP\"). EDLP is our pricing philosophy under which we price items at a low price every day so our customers trust that our prices will not change under frequent promotional activity. Price leadership is core to who we are. Everyday low cost (\"EDLC\") is our commitment to control expenses so those cost savings can be passed along to our customers. Our digital and physical presence provides customers access to our broad assortment anytime and anywhere. We strive to give our customers and members a great digital and physical shopping experience.",
+      "Our operations comprise three reportable segments: Walmart U.S., Walmart International and Sam's Club. Our fiscal year ends on January 31 for our United States (\"U.S.\") and Canadian operations. We consolidate all other operations generally using a one-month lag and on a calendar basis. Our discussion is as of and for the fiscal years ended January 31, 2017 (\"fiscal 2017 \"), January 31, 2016 (\"fiscal 2016 \") and January 31, 2015 (\"fiscal 2015 \"). During fiscal 2017 , we generated total revenues of $485.9 billion , which was primarily comprised of net sales of $481.3 billion .",
+      "We maintain our principal offices at 702 S.W. 8th Street, Bentonville, Arkansas 72716, USA. Our common stock trades on the New York Stock Exchange under the symbol \"WMT.\"",
+      "Although Walmart was incorporated in Delaware in October 1969, the businesses conducted by our founders began in 1945 when Sam M. Walton opened a franchise Ben Franklin variety store in Newport, Arkansas. In 1946, his brother, James L. Walton, opened a similar store in Versailles, Missouri. Until 1962, our founders' business was devoted entirely to the operation of variety stores. In that year, the first Wal-Mart Discount City, which was a discount store, opened in Rogers, Arkansas. In 1983, we opened our first Sam's Club, and in 1988, we opened our first supercenter. In 1998, we opened our first Neighborhood Market.",
+      "In 1991, we began our first international initiative when we entered into a joint venture in Mexico. Since then, our international presence has expanded and, as of January 31, 2017 , our Walmart International segment conducted business in 27 countries.",
+      "In 2000, we began our first digital initiative by creating the walmart.com retail website. Since then, our digital presence has continued to grow. As of January 31, 2017 , we operated e-commerce websites in 11 countries, providing access to Walmart and our various brands around the world.",
+      "## WAL-MART STORES, INC. ANNUAL REPORT ON FORM 10-K FOR THE FISCAL YEAR ENDED JANUARY 31, 2017"
+    ]
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "neutral",
+    "justification": "Balanced or inconclusive tone."
+  }
+}

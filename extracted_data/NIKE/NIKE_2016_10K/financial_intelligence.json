@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "9700",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": null,
+    "operating_income": null,
+    "eps": 67.0,
+    "total_assets": null,
+    "total_liabilities": null,
+    "total_equity": null,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": null,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "We report  our  NIKE  Brand  operations  based  on  our  internal  geographic  organization.  Each  NIKE  Brand  geography  operates  predominantly  in  one  industry:  the  design, development, marketing and selling of athletic footwear, apparel, equipment, accessories and services. Our reportable operating segments for the NIKE Brand are: North America, Western Europe, Central &amp; Eastern Europe, Greater China, Japan and Emerging Markets. Our NIKE Brand Direct to Consumer operations are managed within each geographic operating segment.",
+      "Converse is also a reportable segment and operates in one industry: the design, marketing, licensing and selling of casual sneakers, apparel and accessories. Converse Direct to Consumer operations, including e-commerce, are reported within the Converse operating segment results.",
+      "For fiscal 2016 , NIKE Brand and Converse sales in the United States accounted for approximately 47% of total revenues, compared to 46% for both fiscal 2015 and fiscal 2014 . We sell our NIKE Brand, Jordan Brand, Hurley and Converse products to thousands of retail accounts in the United States, including a mix of footwear stores, sporting goods stores, athletic specialty stores, department stores, skate, tennis and golf shops and other retail accounts. In the United States, we utilize NIKE sales offices to solicit sales  as  well  as  independent  sales  representatives  to  sell  specialty  products  for  golf  and  skateboarding.  During  fiscal  2016  ,  our  three  largest  customers  accounted  for approximately 25% of sales in the United States.",
+      "We make substantial use of our futures ordering program, which allows retailers to order five to six months in advance of delivery with the commitment that their orders will be delivered within a set time period at a fixed price. In fiscal 2016 , 84% of our U.S. wholesale footwear shipments were made under the futures program, compared to 87% in fiscal 2015 and 86% in fiscal 2014 . In fiscal 2016 , 66% of our U.S. wholesale apparel shipments were made under the futures program, compared to 67% in fiscal 2015 and 71% in fiscal 2014 .",
+      "Our Direct to Consumer operations sell NIKE Brand, Jordan Brand, Hurley and Converse products to consumers through our e-commerce website, www.nike.com . In addition, our Direct to Consumer operations sell through the following number of retail stores in the United States:",
+      "| U.S. Retail Stores                                        |   Number |",
+      "|-----------------------------------------------------------|----------|",
+      "| NIKE Brand factory stores                                 |      196 |",
+      "| NIKE Brand in-line stores, including employee-only stores |       34 |",
+      "| Converse stores (including factory stores)                |      103 |"
+    ]
+  },
+  "esg": {
+    "employee_count": 70700
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "9 negative vs 6 positive keywords."
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "2054": {
+    "company": "",
+    "year": "2054",
+    "report_type": "10-K",
+    "currency": "USD",
+    "financials": {
+      "revenue": null,
+      "net_income": null,
+      "operating_income": null,
+      "eps": null,
+      "total_assets": null,
+      "total_liabilities": null,
+      "total_equity": 83754,
+      "total_debt": null,
+      "cash_and_equivalents": null,
+      "operating_cash_flow": null,
+      "free_cash_flow": null
+    },
+    "risks": {
+      "main_risks": [
+        "\" under the sub-caption \"Legal, Tax, Regulatory, Compliance, Reputational and Other Risks.\"",
+        "## Environmental, Social and Governance (\"ESG\") Priorities",
+        "Our ESG strategy is centered on the concept of creating shared value: we believe we maximize long-term value and create competitive advantage for the Company by serving our stakeholders, including our customers, associates, shareholders, suppliers, business partners, and communities. We believe that addressing such societal needs builds the value of our business, including by enhancing customer and associate trust, creating new revenue streams, managing cost and risk, building capabilities for future advantage, and strengthening the underlying systems on which Walmart and our stakeholders rely.",
+        "We prioritize the ESG issues that offer the greatest potential for Walmart to create shared value: issues that rank high in relevance to our business and stakeholders and which Walmart is positioned to make a positive impact. Our current ESG priorities are categorized into four broad themes: opportunity, sustainability, community, and ethics and integrity.",
+        "- Opportunity .  Retail can be a powerful engine for inclusive economic opportunity. We aim to advance diversity, equity, and inclusion, and create opportunity for Walmart associates (as further described in the Human Capital Management section below), our suppliers and workers in supply chains, and the communities in which we operate. Doing so helps us fulfill our customer mission, strengthens our business and helps people build a better life for themselves and their families.",
+        "- Sustainability . Walmart's sustainability efforts focus on our ability to create and preserve long-term value for both people and planet. With respect to people, our sustainability efforts include sourcing responsibly, helping prevent forced labor, empowering women, creating inclusive economic opportunity and selling safer, healthier products. With respect to the planet, our efforts aim to enhance the sustainability of product supply chains by reducing emissions, protecting and restoring nature, and reducing waste. To help address the effects of climate change, Walmart has set science-based targets for emissions reduction, including our goal to achieve zero emissions in our operations by 2040 -without offsets-and to reduce or avoid one billion metric tons of emissions in our value chain by 2030 under our Project Gigaton™ initiative.",
+        "- Community . Walmart aims to serve and strengthen communities by operating our business in a way that meets the needs of our customer and community stakeholder groups, including by providing safer, healthier and more affordable food and other products, disaster support, associate volunteerism, local grant programs and community cohesion initiatives.",
+        "- Ethics and Integrity . At every level of our Company, we work to create a culture that inspires trust among our associates, with our customers, and in the communities we serve.",
+        "We periodically publish information on our ESG priorities, strategies, and progress on our corporate website and may update those disclosures from time to time. Nothing on our website, including our ESG reporting, documents or sections thereof, shall be deemed incorporated by reference into this Annual Report on Form 10-K or incorporated by reference into any of our other filings with the Securities and Exchange Commission.",
+        "At Walmart, we're committed to help people save money and live better around the world. This mission is delivered by our associates who make the difference for our millions of customers and members every day.  As of the end of fiscal 2023, we"
+      ]
+    },
+    "esg": {
+      "employee_count": null
+    },
+    "management_tone": {
+      "sentiment": "neutral",
+      "justification": "Balanced or inconclusive tone."
+    }
+  },
+  "WALMART_2024Q1_10Q": {
+    "company": "",
+    "year": "",
+    "report_type": "10-K",
+    "currency": "USD",
+    "financials": {
+      "revenue": null,
+      "net_income": 9,
+      "operating_income": 6240,
+      "eps": null,
+      "total_assets": null,
+      "total_liabilities": null,
+      "total_equity": 79231,
+      "total_debt": null,
+      "cash_and_equivalents": null,
+      "operating_cash_flow": null,
+      "free_cash_flow": null
+    },
+    "risks": {
+      "main_risks": []
+    },
+    "esg": {
+      "employee_count": null
+    },
+    "management_tone": {
+      "sentiment": "negative",
+      "justification": "7 negative vs 4 positive keywords."
+    }
+  }
+}

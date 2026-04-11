@@ -1,0 +1,29 @@
+{
+  "company": "ACTIVISION BLIZZARD",
+  "year": "2022",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": 2207,
+    "net_income": 587,
+    "operating_income": 583,
+    "eps": null,
+    "total_assets": 46,
+    "total_liabilities": 7725,
+    "total_equity": 20793,
+    "total_debt": null,
+    "cash_and_equivalents": 12,
+    "operating_cash_flow": 1167,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": []
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "7 negative vs 6 positive keywords."
+  }
+}

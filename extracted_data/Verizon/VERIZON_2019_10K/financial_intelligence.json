@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "2013",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": 9,
+    "operating_income": 30378,
+    "eps": null,
+    "total_assets": null,
+    "total_liabilities": null,
+    "total_equity": 62835,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": 35746,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "The following discussion of \"Risk Factors\" identifies the most significant factors that may adversely affect our business, operations, financial condition or future performance. This information should be read in conjunction with \"Management's Discussion and Analysis of Financial Condition and Result of Operations\" and the consolidated financial statements  and  related  notes.  The  following  discussion  of  risks  is  not  all-inclusive  but  is  designed  to  highlight  what  we  believe  are  important  factors  to  consider  when evaluating  our  business  and  expectations.  These  factors  could  cause  our  future  results  to  differ  materially  from  our  historical  results  and  from  expectations  reflected  in forward-looking statements.",
+      "## Cyber attacks impacting our networks or systems could have an adverse effect on our business.",
+      "Cyber attacks, including through the use of malware, computer viruses, dedicated denial of services attacks, credential harvesting, social engineering and other means for obtaining unauthorized access to or disrupting the operation of our networks and systems and those of our suppliers, vendors and other service providers, could have an adverse effect  on  our  business.  Cyber  attacks  may  cause  equipment  failures,  loss  of  information,  including  sensitive  personal  information  of  customers  or  employees  or  valuable technical  and  marketing  information,  as  well  as  disruptions  to  our  or  our  customers'  operations.  Cyber  attacks  against  companies,  including  Verizon,  have  increased  in frequency, scope and potential harm in recent years. They may occur alone or in conjunction with physical attacks, especially where disruption of service is an objective of the attacker. The development and maintenance of systems to prevent such attacks is costly and requires ongoing monitoring and updating to address their increasing prevalence and sophistication. While, to date, we have not been subject to cyber attacks that, individually or in the aggregate, have been material to Verizon's operations or financial condition, the preventive actions we take to reduce the risks associated with cyber attacks, including protection of our systems and networks, may be insufficient to repel or mitigate the effects of a major cyber attack in the future.",
+      "The inability to operate or use our networks and systems or those of our suppliers, vendors and other service providers as a result of cyber attacks, even for a limited period of time, may result in significant expenses to Verizon and/or a loss of market share to other communications providers. The costs associated with a major cyber attack on Verizon could include expensive incentives offered to existing customers and business partners to retain their business, increased expenditures on cybersecurity measures and the use of alternate resources, lost revenues from business interruption and litigation. Further, certain of Verizon's businesses, such as those offering security solutions and infrastructure and cloud services to business customers, could be negatively affected if our ability to protect our own networks and systems is called into question as a result of a cyber attack. Our  presence  in  the  IoT  industry,  which  includes  offerings  of  telematics  products  and  services,  could  also  increase  our  exposure  to  potential  costs  and  expenses  and reputational  harm  in  the  event  of  cyber  attacks  impacting  these  products  or  services.  In  addition,  a  compromise  of  security  or  a  theft  or  other  compromise  of  valuable information, such as financial data and sensitive or private personal information, could result in lawsuits and government claims, investigations or proceedings. Any of these occurrences  could  damage  our  reputation,  adversely  impact  customer  and  investor  confidence  and  result  in  a  material  adverse  effect  on  Verizon's  results  of  operation  or financial condition.",
+      "## Natural disasters, terrorist acts or acts of war could cause damage to our infrastructure and result in significant disruptions to our operations.",
+      "Our business operations are subject to interruption by power outages, terrorist attacks, other hostile acts and natural disasters, including an increasing prevalence of wildfires and intensified storm activities. Such events could cause significant damage to our infrastructure upon which our business operations rely, resulting in degradation or disruption of service to our customers, as well as significant recovery time and expenditures to resume operations. Our system redundancy may be ineffective or inadequate to sustain our operations through all such events. We are implementing, and will continue to implement, measures to protect our infrastructure and operations from the impacts of these events in the future, but these measures and our overall disaster recovery planning may not be sufficient for all eventualities. These events could also damage the infrastructure of the suppliers that provide us with the equipment and services that we need to operate our business and provide products to our customers. These occurrences could result in lost revenues from business interruption, damage to our reputation and reduced profits.",
+      "## We depend on key suppliers and vendors to provide equipment that we need to operate our business.",
+      "We depend on various key suppliers and vendors to provide us, directly or through other suppliers, with equipment and services, such as fiber, switch and network equipment, smartphones and other wireless devices that we need in order to operate our business and provide products to our customers. For example, our smartphone and other device suppliers often rely on one vendor for the manufacture and supply of critical components, such as chipsets, used in their devices, and there are a limited number of companies capable of supplying the network infrastructure equipment on which we depend. These suppliers or vendors could fail to provide equipment or service on a timely basis, or fail to meet our performance expectations, for a number of reasons, including, for example, disruption to the global supply chain as a result of the coronavirus. If such failures occur, we may be unable to provide products and services as and when requested by our customers, or we may be unable to continue to maintain or upgrade our networks. Because of the cost and time lag that can be associated with transitioning from one supplier to another, our business could be substantially disrupted if we were required to, or chose to, replace the products or services of one or more major suppliers with products or services from another source, especially if the replacement became necessary on short notice. Any such disruption could increase our costs, decrease our operating efficiencies and have a material adverse effect on our business, results of operations and financial condition.",
+      "The suppliers and vendors on which we rely may also be subject to litigation with respect to technology on which we depend, including litigation involving claims of patent infringement. Such claims are frequently made in the communications industry. We are unable to predict whether our",
+      "business will be affected by any such litigation. We expect our dependence on key suppliers to continue as we develop and introduce more advanced generations of technology."
+    ]
+  },
+  "esg": {
+    "employee_count": 135000
+  },
+  "management_tone": {
+    "sentiment": "neutral",
+    "justification": "Balanced or inconclusive tone."
+  }
+}

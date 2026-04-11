@@ -1,0 +1,11 @@
+# Ignore virtual environment folder named venv
+venv/
+
+# Ignore environment variable files
+.env
+
+# Ignore Python bytecode caches in any directory
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo

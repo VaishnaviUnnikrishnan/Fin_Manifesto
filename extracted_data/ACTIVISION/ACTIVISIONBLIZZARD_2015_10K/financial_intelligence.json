@@ -1,0 +1,40 @@
+{
+  "company": "ACTIVISION BLIZZARD",
+  "year": "2015",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": 4664,
+    "net_income": 892,
+    "operating_income": null,
+    "eps": 1.19,
+    "total_assets": 12,
+    "total_liabilities": 7183,
+    "total_equity": 8068,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": 1192,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "We wish to caution the reader that the following important risk factors, and those risk factors described elsewhere in this report or in our other filings with the Securities and Exchange Commission, could cause our actual results to differ materially from those stated in forward -looking statements contained in this document and elsewhere. These risks are not presented in order of importance or probability of occurrence. Further, the risks described below are not the only risks that we face. Additional risks and uncertainties not currently known to us or that we currently deem immaterial may also impair our business operations. Any of these risks may have a material adverse effect on our business, reputation, financial condition, results of operations, profitability, cash flows, liquidity or stock price.",
+      "## We may not realize the anticipated benefits from the King Acquisition.",
+      "On February 23, 2016, we completed the King Acquisition. The acquisition and integration of the King business exposes us to a number of legal, financial, accounting, tax, managerial, operational and other risks and challenges. Any of these risks or challenges could adversely affect our financial position, profitability and stock price. Such risks and challenges include, but are not limited to, the following:",
+      "- King could underperform relative to our expectations and the price that we paid for it.",
+      "- King could cause our financial results to differ from our own or the investment community's expectations in any given period, or over the longerterm.",
+      "- The tax consequences of the King Acquisition, or the tax treatment of King's operations going forward, could give rise to incremental tax liabilities that are difficult to predict.",
+      "- Earnings charges relating to the King Acquisition could adversely impact our operating results in any given period, and the impact may be substantially different from period to period.",
+      "- The integration of King could create demands on our management, operational resources and financial and internal control systems that we are unable to effectively handle.",
+      "- We could experience difficulty in integrating King's personnel, operations and financial and other systems and retaining key employees.",
+      "- By acquiring King we may have assumed unknown liabilities or internal control deficiencies, and the liabilities that we assumed as a result of the King Acquisition may prove greater than anticipated. The liabilities we assumed include those with respect to King's ongoing legal proceedings, including purported securities class action lawsuits relating to King's initial public offering in March 2014, and those with respect to King's tax liabilities in various jurisdictions. Any of these liabilities or deficiencies may increase our expenses, adversely affect our financial position or cause us to fail to meet our public financial reporting obligations."
+    ]
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "8 negative vs 6 positive keywords."
+  }
+}

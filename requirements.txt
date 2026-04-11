@@ -1,0 +1,17 @@
+groq==0.9.0
+qdrant-client==1.9.1
+neo4j==5.20.0
+sentence-transformers==2.7.0
+torch
+fastapi==0.111.0
+uvicorn==0.30.1
+python-dotenv==1.0.1
+pydantic==2.7.4
+numpy==1.26.4
+tqdm==4.66.4
+pyvis==0.3.2
+plotly==5.22.0
+pandas==2.2.2
+networkx==3.3
+httpx==0.27.0
+crewai==0.28.0

@@ -1,0 +1,31 @@
+{
+  "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30": {
+    "company": "",
+    "year": "",
+    "report_type": "10-K",
+    "currency": "USD",
+    "financials": {
+      "revenue": null,
+      "net_income": null,
+      "operating_income": null,
+      "eps": null,
+      "total_assets": null,
+      "total_liabilities": null,
+      "total_equity": null,
+      "total_debt": null,
+      "cash_and_equivalents": null,
+      "operating_cash_flow": null,
+      "free_cash_flow": null
+    },
+    "risks": {
+      "main_risks": []
+    },
+    "esg": {
+      "employee_count": null
+    },
+    "management_tone": {
+      "sentiment": "negative",
+      "justification": "5 negative vs 4 positive keywords."
+    }
+  }
+}

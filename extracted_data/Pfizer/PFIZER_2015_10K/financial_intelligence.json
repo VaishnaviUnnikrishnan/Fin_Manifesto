@@ -1,0 +1,31 @@
+{
+  "company": "",
+  "year": "2016",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": 7,
+    "operating_income": null,
+    "eps": null,
+    "total_assets": null,
+    "total_liabilities": 102463,
+    "total_equity": null,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": 14512,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "| ITEM 1B. UNRESOLVED STAFF COMMENTS                                                                      | 33     |"
+    ]
+  },
+  "esg": {
+    "employee_count": 3900
+  },
+  "management_tone": {
+    "sentiment": "positive",
+    "justification": "9 positive vs 8 negative keywords."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "2022",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": null,
+    "operating_income": 1638610,
+    "eps": null,
+    "total_assets": null,
+    "total_liabilities": 3410600,
+    "total_equity": 1959811,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": 1481915,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "The risks described below could materially and adversely affect our business, financial condition, results of operations, or future growth. We could also be affected by additional risks that apply to all companies operating in the United States, as well as other risks that are not presently known to us or that we currently consider to be immaterial. You should carefully consider the following risks and all of the other information contained in this Annual Report on Form 10-K before making an investment in our common stock.",
+      "## Business, Operational and Strategic Risks",
+      "## We may not be able to sustain our growth plans and successfully implement our long-range strategic, operational and financial plans, which could have a material adverse effect on our business, financial condition, profitability, and cash flows.",
+      "Our continued and future growth largely depends on our ability to implement our long-range strategic, operational and financial plans and successfully open and operate new stores on a profitable basis. There can be no assurance that we will be successful in implementing our growth plans, long-range strategic imperatives and/or operational excellence priorities, including continuous improvement, Project SOAR (our replacement enterprise resource planning platform) and supply chain optimization, and our failure to do so could have a material adverse effect on our business, financial condition, profitability, and cash flows.",
+      "## If we are unable to gauge beauty trends and react to changing consumer preferences in a timely manner, our sales may decrease.",
+      "We believe our success depends in substantial part on our ability to:",
+      "- recognize and define product and beauty trends;",
+      "- anticipate, gauge, and react to changing consumer preferences (including relating to sustainability of product sources and packaging, ingredient transparency, and animal welfare) in a timely manner;",
+      "- translate market trends into appropriate, saleable product, and service offerings in our stores and salons in advance of our competitors;",
+      "- develop and maintain vendor relationships that provide us access to the newest merchandise on reasonable terms; and"
+    ]
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "9 negative vs 6 positive keywords."
+  }
+}

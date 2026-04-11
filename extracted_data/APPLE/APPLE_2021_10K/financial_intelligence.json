@@ -1,0 +1,40 @@
+{
+  "company": "",
+  "year": "",
+  "report_type": "10-K",
+  "currency": "USD",
+  "financials": {
+    "revenue": null,
+    "net_income": 1003,
+    "operating_income": null,
+    "eps": null,
+    "total_assets": null,
+    "total_liabilities": 287912,
+    "total_equity": 63090,
+    "total_debt": null,
+    "cash_and_equivalents": null,
+    "operating_cash_flow": null,
+    "free_cash_flow": null
+  },
+  "risks": {
+    "main_risks": [
+      "The Company's business, reputation, results of operations and financial condition, as well as the price of the Company's stock, can be affected by a number of factors,  whether  currently  known  or  unknown,  including  those  described  below.  When  any  one  or  more  of  these  risks  materialize  from  time  to  time,  the Company's business, reputation, results of operations and financial condition, as well as the price of the Company's stock, can be materially and adversely affected.",
+      "Because of the following factors, as well as other factors affecting the Company's results of operations and financial condition, past financial performance should not be considered to be a reliable indicator of future performance, and investors should not use historical trends to anticipate results or trends in future periods. This discussion of risk factors contains forward-looking statements.",
+      "This section should be read in conjunction with Part II, Item 7, 'Management's Discussion and Analysis of Financial Condition and Results of Operations' and the consolidated financial statements and accompanying notes in Part II, Item 8, 'Financial Statements and Supplementary Data' of this Form 10-K.",
+      "## The Company's business, results of operations and financial condition, as well as the price of the Company's stock, have been adversely affected and could in the future be materially adversely affected by the COVID-19 pandemic.",
+      "COVID-19 has had, and continues to have, a significant impact around the world, prompting governments and businesses to take unprecedented measures in response. Such measures have included restrictions on travel and business operations, temporary closures of businesses, and quarantine and shelter-in-place orders. The COVID-19 pandemic has at times significantly curtailed global economic activity and caused significant volatility and disruption in global financial markets.",
+      "The COVID-19 pandemic and the measures taken by many countries in response have adversely affected and could in the future materially adversely impact the Company's business, results of operations and financial condition, as well as the price of the Company's stock. During the course of the pandemic, certain of the Company's component suppliers and manufacturing and logistical service providers have experienced disruptions, resulting in supply shortages that affected sales worldwide, and similar disruptions could occur in the future. The Company's retail stores, as well as channel partner points of sale, have been temporarily closed at various times. In many cases, as stores and points of sale have reopened, they are subject to operating restrictions to protect public health and the health and safety of employees and customers. The Company has at times required substantially all of its employees to work remotely.",
+      "The Company continues to monitor the situation and take appropriate actions in accordance with the recommendations and requirements of relevant authorities. The extent to which the COVID-19 pandemic may impact the Company's operational and financial performance remains uncertain and will depend on many factors outside the Company's control, including the timing, extent, trajectory and duration of the pandemic, the emergence of new variants, the development, availability, distribution and effectiveness of vaccines and treatments, the imposition of protective public safety measures, and the impact of the pandemic on the global economy and demand for consumer products. Additional future impacts on the Company may include, but are not limited to, material adverse effects on demand for  the  Company's  products  and  services,  the  Company's  supply  chain  and  sales  and  distribution  channels,  the  Company's  ability  to  execute  its strategic plans, and the Company's profitability and cost structure.",
+      "To the extent the COVID-19 pandemic adversely affects the Company's business, results of operations, financial condition and stock price, it may also have the effect of heightening many of the other risks described in this Part I, Item 1A of this Form 10-K.",
+      "## The Company's operations and performance depend significantly on global and regional economic conditions and adverse economic conditions can materially adversely affect the Company's business, results of operations and financial condition.",
+      "The Company has international operations with sales outside the U.S. representing a majority of the Company's total net sales. In addition, the Company's global supply chain is large and complex and a majority of the Company's supplier facilities, including manufacturing and assembly sites, are located outside the U.S. As a result, the Company's operations and performance depend significantly on global and regional economic conditions."
+    ]
+  },
+  "esg": {
+    "employee_count": null
+  },
+  "management_tone": {
+    "sentiment": "negative",
+    "justification": "7 negative vs 6 positive keywords."
+  }
+}
