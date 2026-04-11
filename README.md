@@ -4,8 +4,8 @@ Longitudinal & Comparative Intelligence Engine using:
 - **Neo4j** — knowledge graph (temporal chains, peer relationships)
 - **Qdrant** — vector store (semantic chunk retrieval)
 - **Groq llama-3.3-70b** — LLM generation
-- **BAAI/bge-large-en-v1.5** — embeddings
-- **PyVis + Plotly** — graph visualization
+- **all-MiniLM-L6-v2** — embeddings
+- **networkx + Plotly** — graph visualization
 
 ---
 
