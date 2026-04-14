@@ -181,7 +181,16 @@ graph_rag/
 (:Metric)-[:NEXT_PERIOD]->(:Metric)    ← temporal chain
 (:Metric)-[:SOURCED_FROM]->(:Chunk)
 ```
-=======
-# Fin_Manifesto
-AI-powered financial intelligence suite: multi-document RAG for trend analysis, benchmarking, anomaly detection, PDF extraction, ESG mapping, and automated dashboards.
+## Output Screenshots
+
+<img width="1365" height="598" alt="image" src="https://github.com/user-attachments/assets/6969e2d2-6470-40e4-be2c-24a3bebfadd3" />
+<img width="1365" height="599" alt="image" src="https://github.com/user-attachments/assets/1a284276-35ea-445a-98bf-a024bc3a3dfb" />
+<img width="1363" height="607" alt="image" src="https://github.com/user-attachments/assets/177dc4fe-11de-478f-9e88-ca330fda516a" />
+<img width="1365" height="599" alt="image" src="https://github.com/user-attachments/assets/17d840a5-c327-4fdd-ae7d-c5017145ebc7" />
+<img width="1360" height="602" alt="image" src="https://github.com/user-attachments/assets/babb9351-78a6-4868-b692-659a2badb1a4" />
+
+
+
+
+
 
